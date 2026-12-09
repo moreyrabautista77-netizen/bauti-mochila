@@ -101,3 +101,16 @@ main{position:absolute;top:48px;left:0;right:0;bottom:0}
 
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#000c;border:1px solid var(--line2);padding:8px 14px;border-radius:8px;opacity:0;transition:.2s;pointer-events:none}
 #toast.show{opacity:1}
+
+.src{display:flex;align-items:center;gap:8px;margin:6px 0}
+.srcbtn{background:var(--panel2);border:1px solid var(--line2);border-radius:6px;padding:5px 9px;cursor:pointer;white-space:nowrap;color:var(--text)!important}
+.srcbtn:hover{border-color:var(--acc)}
+.src .hint{margin:0;font-size:11px}
+.chk.inline{display:inline-flex;align-items:center;gap:5px;padding:0;color:var(--text)}
+.chk.inline input{margin:0}
+.cand .why{font-size:11px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:210px}
+.transcript{background:#101014;border:1px solid var(--line);border-radius:8px;padding:8px;max-height:110px;overflow-y:auto;font-size:12px;line-height:1.5}
+.hits{max-height:160px;overflow-y:auto;font-size:12px}
+.hit{padding:4px 6px;border-radius:6px;cursor:pointer}
+.hit:hover{background:#ffffff0d}
+.hit b{color:var(--acc);margin-right:6px}

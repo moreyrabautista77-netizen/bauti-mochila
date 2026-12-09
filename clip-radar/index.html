@@ -26,8 +26,20 @@
       <label class="drop" id="drop">
         <input type="file" id="fileIn" accept="video/*,audio/*" hidden>
         <span>Arrastrá el video acá o hacé clic para elegirlo</span>
-        <small>MP4 / WEBM / MOV. Hasta ~1,5 GB (≈1–2 h de stream) para el análisis.</small>
+        <small>MP4 / WEBM / MOV. También podés soltar acá el chat y los subtítulos.</small>
       </label>
+      <div class="src">
+        <label class="srcbtn"><input type="file" id="chatIn" accept=".json,.txt,.log,.csv" hidden>💬 Cargar chat</label>
+        <span class="hint" id="chatInfo">Opcional, pero es la mejor señal. Twitch o YouTube.</span>
+      </div>
+      <div class="src">
+        <label class="srcbtn"><input type="file" id="subIn" accept=".srt,.vtt" hidden>📝 Cargar subtítulos</label>
+        <span class="hint" id="subInfo">Opcional: .srt / .vtt para buscar frases y quemarlos en el clip.</span>
+      </div>
+      <div class="row wrap">
+        <label class="chk inline"><input type="checkbox" id="useAudio" checked> Usar audio</label>
+        <label>Retraso del chat</label><input type="number" id="chatDelay" value="6" min="0" max="30" style="width:52px"><span class="hint">s</span>
+      </div>
       <div class="row"><label>Largo del clip</label>
         <select id="clipLen">
           <option value="30">30 s (Shorts / TikTok rápido)</option>
@@ -39,7 +51,7 @@
       <div class="row"><label>Cantidad de candidatos</label><input type="number" id="nCand" value="10" min="3" max="30"></div>
       <button class="primary wide" id="btnAnalyze" disabled>Analizar momentos</button>
       <div class="status" id="anStatus"></div>
-      <p class="hint">Busca picos de audio por encima del nivel normal del stream: gritos, risas, festejos, peleas. No ve la imagen ni entiende lo que se dice: es un filtro para no mirar 3 horas, no un juez.</p>
+      <p class="hint">Busca dónde el chat se acelera (y se llena de KEKW, jaja, "clip", ???) y dónde el audio sube por encima de lo normal. El chat se descuenta unos segundos porque reacciona tarde. Es un filtro para no mirar 3 horas, no un juez.</p>
     </div>
     <div class="card grow">
       <h3>Candidatos</h3>
@@ -59,6 +71,8 @@
         <button data-nudge="end:-1">−1s</button><button data-nudge="end:1">+1s</button>
         <span class="pill" id="cutDur">0 s</span>
         <button id="btnPreview">▶ Ver clip</button>
+        <button id="btnSetIn" title="Usar el momento actual del video como inicio">[ Inicio acá</button>
+        <button id="btnSetOut" title="Usar el momento actual del video como fin">Fin acá ]</button>
       </div>
       <div class="row wrap">
         <label>Formato</label>
@@ -68,15 +82,24 @@
           <option value="orig">Original (sin cambiar)</option>
         </select>
         <label>Encuadre</label><input type="range" id="cropX" min="0" max="100" value="50" style="width:120px" title="Mover el recorte a izquierda/derecha">
+        <label class="chk inline"><input type="checkbox" id="burnSubs"> Subtítulos en el video</label>
       </div>
       <div class="row wrap">
         <label>Texto gancho arriba</label><input type="text" id="hookText" placeholder="Ej: NO PUEDE SER LO QUE HIZO 😳" style="flex:1">
       </div>
       <div class="row">
         <button class="primary" id="btnExport" disabled>⬇ Exportar clip</button>
+        <button id="btnExportAll" disabled>⬇ Exportar los</button><input type="number" id="nExport" value="5" min="1" max="30" style="width:52px"><span class="hint">mejores</span>
+        <button id="btnCancel" class="danger" hidden>Cancelar</button>
         <span class="status" id="expStatus"></span>
       </div>
-      <p class="hint">La exportación graba en tiempo real (un clip de 60 s tarda 60 s). Dejá la pestaña visible. Para subtítulos y edición fina, pasalo a CapCut después.</p>
+      <p class="hint">La exportación graba en tiempo real (un clip de 60 s tarda 60 s). Dejá la pestaña visible. Al exportar varios, Chrome pregunta una vez si permitís descargas múltiples: decile que sí.</p>
+    </div>
+    <div class="card">
+      <div class="row"><h3 style="margin:0;flex:1">Lo que se dice</h3><button id="btnToCopy">Usar para títulos →</button></div>
+      <div id="transcript" class="transcript"></div>
+      <div class="row"><input type="text" id="subSearch" placeholder="Buscar una frase en los subtítulos o el chat (ej: no puede ser)" style="flex:1"></div>
+      <div id="subHits" class="hits"></div>
     </div>
   </div>
 </section>
@@ -131,6 +154,8 @@
           <option value="sorpresa">Sorpresa / fail</option><option value="epico">Épico / logro</option>
           <option value="info">Dato / info útil</option><option value="emotivo">Emotivo</option>
         </select></div>
+      <div class="row"><label>Lo que se dice</label></div>
+      <textarea id="cpQuote" rows="3" placeholder="Opcional: pegá lo que dice en el clip (o mandalo desde la pestaña 1). Se usa para sacar una frase para el título."></textarea>
       <div class="row"><label>Hashtags extra</label><input type="text" id="cpTags" placeholder="separados por espacio" style="flex:1"></div>
       <button class="primary wide" id="btnGen">Generar</button>
       <p class="hint">Los títulos se arman con plantillas que funcionan en clipping, sin internet. Elegí uno y ajustalo con tus palabras: el que suena a vos rinde más que el genérico.</p>
