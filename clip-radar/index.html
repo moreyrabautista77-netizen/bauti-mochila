@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Clip Radar — momentos, puntaje y títulos para clips</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand"><span class="logo-mark">◉</span><span>CLIP<b>RADAR</b></span></div>
+  <nav class="tabs" id="tabs">
+    <button data-view="moments" class="active">1 · Buscar momentos</button>
+    <button data-view="score">2 · Puntaje del clip</button>
+    <button data-view="copy">3 · Título y descripción</button>
+    <button data-view="log">4 · Mis resultados</button>
+  </nav>
+</header>
+
+<main>
+<!-- ================= 1. MOMENTOS ================= -->
+<section class="view active" id="view-moments">
+  <div class="col left">
+    <div class="card">
+      <h3>Video o VOD del stream</h3>
+      <label class="drop" id="drop">
+        <input type="file" id="fileIn" accept="video/*,audio/*" hidden>
+        <span>Arrastrá el video acá o hacé clic para elegirlo</span>
+        <small>MP4 / WEBM / MOV. Hasta ~1,5 GB (≈1–2 h de stream) para el análisis.</small>
+      </label>
+      <div class="row"><label>Largo del clip</label>
+        <select id="clipLen">
+          <option value="30">30 s (Shorts / TikTok rápido)</option>
+          <option value="45">45 s</option>
+          <option value="62" selected>62 s (apto pagos TikTok, +1 min)</option>
+          <option value="90">90 s</option>
+        </select>
+      </div>
+      <div class="row"><label>Cantidad de candidatos</label><input type="number" id="nCand" value="10" min="3" max="30"></div>
+      <button class="primary wide" id="btnAnalyze" disabled>Analizar momentos</button>
+      <div class="status" id="anStatus"></div>
+      <p class="hint">Busca picos de audio por encima del nivel normal del stream: gritos, risas, festejos, peleas. No ve la imagen ni entiende lo que se dice: es un filtro para no mirar 3 horas, no un juez.</p>
+    </div>
+    <div class="card grow">
+      <h3>Candidatos</h3>
+      <div id="candList" class="list"><div class="empty">Todavía no hay análisis.</div></div>
+    </div>
+  </div>
+
+  <div class="col main">
+    <div class="player-wrap"><video id="video" controls playsinline></video></div>
+    <canvas id="timeline" height="90"></canvas>
+    <div class="card">
+      <h3>Clip seleccionado</h3>
+      <div class="row wrap">
+        <label>Inicio</label><input type="text" id="cutStart" value="0:00" class="t">
+        <button data-nudge="start:-1">−1s</button><button data-nudge="start:1">+1s</button>
+        <label>Fin</label><input type="text" id="cutEnd" value="0:00" class="t">
+        <button data-nudge="end:-1">−1s</button><button data-nudge="end:1">+1s</button>
+        <span class="pill" id="cutDur">0 s</span>
+        <button id="btnPreview">▶ Ver clip</button>
+      </div>
+      <div class="row wrap">
+        <label>Formato</label>
+        <select id="expMode">
+          <option value="blur">Vertical 9:16 con fondo desenfocado</option>
+          <option value="crop">Vertical 9:16 recortado</option>
+          <option value="orig">Original (sin cambiar)</option>
+        </select>
+        <label>Encuadre</label><input type="range" id="cropX" min="0" max="100" value="50" style="width:120px" title="Mover el recorte a izquierda/derecha">
+      </div>
+      <div class="row wrap">
+        <label>Texto gancho arriba</label><input type="text" id="hookText" placeholder="Ej: NO PUEDE SER LO QUE HIZO 😳" style="flex:1">
+      </div>
+      <div class="row">
+        <button class="primary" id="btnExport" disabled>⬇ Exportar clip</button>
+        <span class="status" id="expStatus"></span>
+      </div>
+      <p class="hint">La exportación graba en tiempo real (un clip de 60 s tarda 60 s). Dejá la pestaña visible. Para subtítulos y edición fina, pasalo a CapCut después.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. PUNTAJE ================= -->
+<section class="view" id="view-score">
+  <div class="col left wide-left">
+    <div class="card grow scroll">
+      <h3>Contestá sobre el clip</h3>
+      <div class="row"><label>Nombre del clip</label><input type="text" id="scName" placeholder="Ej: X se enoja con el chat" style="flex:1"></div>
+      <div class="row"><label>Plataforma</label>
+        <select id="scPlat"><option value="tiktok">TikTok</option><option value="shorts">YouTube Shorts</option><option value="ambas">Ambas</option></select>
+        <label>Duración (s)</label><input type="number" id="scDur" value="62" min="5" max="600" style="width:70px">
+      </div>
+      <div id="qs"></div>
+      <h3 style="margin-top:14px">Monetización</h3>
+      <div id="monoQs"></div>
+    </div>
+  </div>
+  <div class="col main">
+    <div class="card">
+      <div class="score-head">
+        <div class="gauge"><canvas id="gauge" width="220" height="130"></canvas><div class="gnum" id="scNum">0</div></div>
+        <div>
+          <div class="glabel" id="scLabel">—</div>
+          <div class="hint" id="scSub"></div>
+          <button class="primary" id="btnLogScore">Guardar en "Mis resultados"</button>
+        </div>
+      </div>
+    </div>
+    <div class="card"><h3>Qué mejorar primero</h3><ol id="fixes" class="fixes"></ol></div>
+    <div class="card"><h3>Riesgo de monetización</h3><div id="monoOut"></div></div>
+    <div class="card"><h3>Desglose</h3><div id="breakdown" class="breakdown"></div>
+      <p class="hint">Los pesos son una regla general de clipping, no un modelo entrenado. Cargá tus vistas reales en "Mis resultados" para ver si el puntaje te predice algo con tus propios clips.</p></div>
+  </div>
+</section>
+
+<!-- ================= 3. TÍTULOS ================= -->
+<section class="view" id="view-copy">
+  <div class="col left wide-left">
+    <div class="card grow scroll">
+      <h3>Datos del clip</h3>
+      <div class="row"><label>Plataforma</label>
+        <select id="cpPlat"><option value="tiktok">TikTok</option><option value="shorts">YouTube Shorts</option></select></div>
+      <div class="row"><label>Protagonista</label><input type="text" id="cpWho" placeholder="Ej: Spreen, Messi, el profe" style="flex:1"></div>
+      <div class="row"><label>Su @ (crédito)</label><input type="text" id="cpAt" placeholder="@usuario" style="flex:1"></div>
+      <div class="row"><label>Qué pasó (corto)</label><input type="text" id="cpWhat" placeholder="Ej: le ganó al campeón en el último segundo" style="flex:1"></div>
+      <div class="row"><label>Tema del momento</label><input type="text" id="cpTopic" placeholder="Ej: Mundial, La Velada, Gran Hermano" style="flex:1"></div>
+      <div class="row"><label>Emoción</label>
+        <select id="cpEmo">
+          <option value="risa">Risa</option><option value="polemica">Polémica / pelea</option>
+          <option value="sorpresa">Sorpresa / fail</option><option value="epico">Épico / logro</option>
+          <option value="info">Dato / info útil</option><option value="emotivo">Emotivo</option>
+        </select></div>
+      <div class="row"><label>Hashtags extra</label><input type="text" id="cpTags" placeholder="separados por espacio" style="flex:1"></div>
+      <button class="primary wide" id="btnGen">Generar</button>
+      <p class="hint">Los títulos se arman con plantillas que funcionan en clipping, sin internet. Elegí uno y ajustalo con tus palabras: el que suena a vos rinde más que el genérico.</p>
+    </div>
+  </div>
+  <div class="col main">
+    <div class="card"><div class="row"><h3 style="margin:0;flex:1">Títulos</h3><button id="btnMore">↻ Otras ideas</button></div><div id="titles" class="list"></div></div>
+    <div class="card"><div class="row"><h3 style="margin:0;flex:1">Descripción</h3><button data-copy="desc">Copiar</button></div><textarea id="desc" rows="9"></textarea></div>
+    <div class="card"><div class="row"><h3 style="margin:0;flex:1">Hashtags</h3><button data-copy="tags">Copiar</button></div><textarea id="tags" rows="2"></textarea></div>
+  </div>
+</section>
+
+<!-- ================= 4. RESULTADOS ================= -->
+<section class="view" id="view-log">
+  <div class="col main full">
+    <div class="card">
+      <h3>¿Tu puntaje predice algo?</h3>
+      <div id="calib" class="calib"></div>
+      <p class="hint">Anotá las vistas a las 48 h de cada clip. Con 15–20 clips ya se ve si los de puntaje alto rinden más. Si no, el puntaje no sirve para tu canal y hay que cambiar los pesos.</p>
+    </div>
+    <div class="card grow scroll">
+      <div class="row"><h3 style="margin:0;flex:1">Registro</h3>
+        <button id="btnCsv">⬇ CSV</button><button id="btnClear" class="danger">Borrar todo</button></div>
+      <table class="tbl"><thead><tr><th>Fecha</th><th>Clip</th><th>Plataforma</th><th>Puntaje</th><th>Vistas 48 h</th><th></th></tr></thead>
+        <tbody id="logBody"></tbody></table>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
