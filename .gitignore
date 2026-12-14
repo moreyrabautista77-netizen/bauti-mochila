@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Imágenes de terceros (fotos/marcas): solo para imprimir, no se suben
+posters-nba/estilo-foto/
