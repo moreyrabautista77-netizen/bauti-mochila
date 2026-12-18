@@ -1,0 +1,24 @@
+{%- assign c = section.settings.coleccion -%}{%- if c == blank -%}{%- assign c = collections.all -%}{%- endif -%}
+{%- if c != blank and c.products_count > 0 -%}
+<section class="sec wrap">
+  <div class="sec-head">
+    <div><h2>{{ section.settings.titulo | default: c.title }}</h2>{% if section.settings.sub != blank %}<div class="sub">{{ section.settings.sub }}</div>{% endif %}</div>
+    <a class="linkbtn" href="{{ c.url }}">Ver todo</a>
+  </div>
+  <div class="grid">
+    {%- for product in c.products limit: section.settings.cantidad -%}{% render 'product-card', product: product %}{%- endfor -%}
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Vidriera de productos",
+  "settings": [
+    { "type": "collection", "id": "coleccion", "label": "Colección", "info": "Vacío = todos los productos." },
+    { "type": "text", "id": "titulo", "label": "Título" },
+    { "type": "text", "id": "sub", "label": "Bajada" },
+    { "type": "range", "id": "cantidad", "label": "Productos a mostrar", "min": 2, "max": 24, "step": 1, "default": 8 }
+  ],
+  "presets": [{ "name": "Vidriera de productos" }]
+}
+{% endschema %}

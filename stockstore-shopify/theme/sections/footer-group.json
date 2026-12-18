@@ -1,0 +1,16 @@
+{
+  "type": "footer",
+  "name": "Grupo de pie",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "settings": { "eslogan": "Stockstore. Lo bueno, de alguien que conocés.", "pagos": "Mercado Pago, Transferencia, Efectivo, Tarjetas" },
+      "blocks": {
+        "p1": { "type": "politica", "settings": { "titulo": "Envíos", "texto": "Entrega en menos de 48 hs en Corrientes Capital. Envíos al resto del país." } },
+        "p2": { "type": "politica", "settings": { "titulo": "Garantía", "texto": "Todos los productos tienen 1 semana de garantía." } }
+      },
+      "block_order": ["p1", "p2"]
+    }
+  },
+  "order": ["footer"]
+}

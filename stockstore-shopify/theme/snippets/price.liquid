@@ -1,0 +1,16 @@
+{%- comment -%} Precio + precio tachado + escala de cantidad. Recibe product {%- endcomment -%}
+{%- assign v = product.selected_or_first_available_variant -%}
+<div class="price-row">
+  <span class="price num" data-price>{{ v.price | money_without_trailing_zeros }}</span>
+  <span class="old num" data-compare {% unless v.compare_at_price > v.price %}hidden{% endunless %}>{{ v.compare_at_price | money_without_trailing_zeros }}</span>
+</div>
+{%- if settings.desc_transferencia > 0 -%}
+  {%- assign tp = 100 | minus: settings.desc_transferencia | times: v.price | divided_by: 100 -%}
+  <div class="pay-line num">{{ tp | money_without_trailing_zeros }} con transferencia</div>
+{%- endif -%}
+{%- if settings.cuotas_texto != blank -%}<div class="fee-line">{{ settings.cuotas_texto }}</div>{%- endif -%}
+{%- capture tl %}{% render 'tiers-list', product: product %}{% endcapture -%}
+{%- if tl != blank -%}
+  {%- assign t0 = tl | split: '|' | first | split: ':' -%}
+  <div class="tier-line num">Llevá {{ t0[0] | plus: 0 }} por {{ t0[1] | plus: 0 | times: 100 | money_without_trailing_zeros }}</div>
+{%- endif -%}

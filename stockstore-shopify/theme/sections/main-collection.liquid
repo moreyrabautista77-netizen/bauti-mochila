@@ -1,0 +1,23 @@
+{%- paginate collection.products by section.settings.por_pagina -%}
+<div class="wrap">
+  <div class="page-head sec-head">
+    <div><h1>{{ collection.title }}</h1>{% if collection.description != blank %}<div class="sub rte">{{ collection.description }}</div>{% endif %}<div class="sub">{{ collection.products_count }} {% if collection.products_count == 1 %}producto{% else %}productos{% endif %}</div></div>
+    <div class="tools">
+      <label class="sr" for="sort">Ordenar</label>
+      <select class="select" id="sort" data-sort>
+        {%- assign sort = collection.sort_by | default: collection.default_sort_by -%}
+        {%- for o in collection.sort_options -%}<option value="{{ o.value }}" {% if o.value == sort %}selected{% endif %}>{{ o.name }}</option>{%- endfor -%}
+      </select>
+    </div>
+  </div>
+  {%- if collection.products.size > 0 -%}
+    <div class="grid">{%- for product in collection.products -%}{% render 'product-card', product: product %}{%- endfor -%}</div>
+  {%- else -%}
+    <div class="empty"><b>No hay productos acá todavía</b><a class="btn btn-accent btn-sm" href="{{ routes.all_products_collection_url }}">Ver todo</a></div>
+  {%- endif -%}
+  {%- if paginate.pages > 1 -%}<nav class="pagination" aria-label="Páginas">{{ paginate | default_pagination: next: '›', previous: '‹' }}</nav>{%- endif -%}
+</div>
+{%- endpaginate -%}
+{% schema %}
+{ "name": "Colección", "settings": [{ "type": "range", "id": "por_pagina", "label": "Productos por página", "min": 8, "max": 48, "step": 4, "default": 24 }] }
+{% endschema %}

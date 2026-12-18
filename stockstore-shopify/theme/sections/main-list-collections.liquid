@@ -1,0 +1,9 @@
+<div class="wrap">
+  <div class="page-head"><h1>Categorías</h1></div>
+  <div class="cats">
+    {%- for c in collections -%}{%- if c.handle != 'frontpage' and c.products_count > 0 -%}
+      <a class="cat" href="{{ c.url }}"><span class="cat-ic">{% render 'icon', name: 'caja' %}</span><span><b>{{ c.title }}</b><span>{{ c.products_count }} {% if c.products_count == 1 %}producto{% else %}productos{% endif %}</span></span></a>
+    {%- endif -%}{%- endfor -%}
+  </div>
+</div>
+{% schema %}{ "name": "Lista de colecciones" }{% endschema %}

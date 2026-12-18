@@ -1,0 +1,17 @@
+{
+  "type": "header",
+  "name": "Grupo de encabezado",
+  "sections": {
+    "trust": {
+      "type": "trust-bar",
+      "blocks": {
+        "t1": { "type": "item", "settings": { "texto": "Entrega en menos de 48hs en Corrientes" } },
+        "t2": { "type": "item", "settings": { "texto": "Envíos a todo el país" } },
+        "t3": { "type": "item", "settings": { "texto": "1 semana de garantía" } }
+      },
+      "block_order": ["t1", "t2", "t3"]
+    },
+    "header": { "type": "header", "settings": { "placeholder": "Buscá auriculares, remeras, cargadores…" } }
+  },
+  "order": ["trust", "header"]
+}

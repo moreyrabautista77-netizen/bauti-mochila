@@ -1,0 +1,3 @@
+{% layout none %}
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tarjeta de regalo – {{ shop.name }}</title>{{ 'stockstore.css' | asset_url | stylesheet_tag }}{{ content_for_header }}</head>
+<body><div class="wrap c404"><b>{{ gift_card.balance | money_without_trailing_zeros }}</b><h1>Tarjeta de regalo de {{ shop.name }}</h1><p>Código: <strong>{{ gift_card.code | format_code }}</strong></p>{% if gift_card.expired %}<p class="note">Venció el {{ gift_card.expires_on | date: '%d/%m/%Y' }}</p>{% endif %}<a class="btn btn-accent" href="{{ shop.url }}">Ir a la tienda</a></div></body></html>

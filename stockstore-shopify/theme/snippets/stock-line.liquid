@@ -1,0 +1,7 @@
+{%- assign v = product.selected_or_first_available_variant -%}
+{%- if product.tags contains 'a-pedido' -%}
+  <div class="stock-line ped">A pedido · llega en 2 a 7 días</div>
+{%- elsif product.available == false -%}
+{%- elsif v.inventory_management == 'shopify' and v.inventory_quantity > 0 and v.inventory_quantity <= 3 and v.inventory_policy == 'deny' -%}
+  <div class="stock-line">{% if v.inventory_quantity == 1 %}Último disponible{% else %}Quedan {{ v.inventory_quantity }}{% endif %}</div>
+{%- endif -%}

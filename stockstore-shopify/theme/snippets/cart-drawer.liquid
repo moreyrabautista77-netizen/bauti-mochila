@@ -1,0 +1,17 @@
+<div class="scrim" id="cart-drawer" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="drawer-head">
+      <h2 id="cart-title">Tu carrito</h2>
+      <button class="x" type="button" data-close-cart aria-label="Cerrar">{% render 'icon', name: 'x' %}</button>
+    </div>
+    <div class="drawer-body" data-cart-body></div>
+    <div class="drawer-foot" data-cart-foot hidden>
+      <div data-cart-progress></div>
+      <div data-cart-disc></div>
+      <div class="tot"><span>Total</span><b class="num" data-cart-total></b></div>
+      <div class="note">Los descuentos por cantidad se aplican solos en el carrito y al pagar.</div>
+      <form action="{{ routes.cart_url }}" method="post"><button class="btn btn-accent btn-block" type="submit" name="checkout">Finalizar compra</button></form>
+      <a class="btn btn-wa btn-block" data-cart-wa href="#" target="_blank" rel="noopener" hidden>{% render 'icon-whatsapp' %}Enviar pedido por WhatsApp</a>
+    </div>
+  </aside>
+</div>

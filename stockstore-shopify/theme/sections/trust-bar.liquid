@@ -1,0 +1,19 @@
+{%- assign items = section.blocks | where: 'type', 'item' -%}
+{%- if items.size > 0 -%}
+<div class="trust" role="note" aria-label="Por qué comprarnos">
+  <div class="trust-run">
+    {%- capture inner -%}{%- for b in items -%}<span {{ b.shopify_attributes }}>{{ b.settings.texto }}</span>{%- endfor -%}{%- endcapture -%}
+    <div class="trust-in">{{ inner }}</div>
+    <div class="trust-in trust-dup" aria-hidden="true">{{ inner }}</div>
+  </div>
+</div>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Barra de confianza",
+  "class": "section-trust",
+  "max_blocks": 6,
+  "blocks": [{ "type": "item", "name": "Mensaje", "settings": [{ "type": "inline_richtext", "id": "texto", "label": "Texto", "default": "Envíos a todo el país" }] }],
+  "presets": [{ "name": "Barra de confianza" }]
+}
+{% endschema %}

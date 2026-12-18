@@ -1,0 +1,55 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "eyebrow": "Corrientes Capital",
+        "titulo": "Lo bueno, de alguien que conocés.",
+        "texto": "Perfumes, tecnología y ropa elegidos uno por uno. Te lo llevo en 48 hs en Corrientes, con garantía.",
+        "boton": "Ver productos",
+        "producto": "airpods-pro-2"
+      }
+    },
+    "perks": {
+      "type": "perks",
+      "blocks": {
+        "p1": { "type": "perk", "settings": { "icono": "envio", "titulo": "Envíos a todo el país", "texto": "Entrega en menos de 48 hs en Corrientes Capital" } },
+        "p2": { "type": "perk", "settings": { "icono": "pago", "titulo": "Pagá como quieras", "texto": "Mercado Pago, transferencia, efectivo y tarjetas" } },
+        "p3": { "type": "perk", "settings": { "icono": "garantia", "titulo": "1 semana de garantía", "texto": "En todos los productos" } }
+      },
+      "block_order": ["p1", "p2", "p3"]
+    },
+    "cats": {
+      "type": "category-list",
+      "settings": { "titulo": "Categorías" },
+      "blocks": {
+        "c1": { "type": "cat", "settings": { "coleccion": "auriculares", "icono": "audio" } },
+        "c2": { "type": "cat", "settings": { "coleccion": "parlantes", "icono": "parlante" } },
+        "c3": { "type": "cat", "settings": { "coleccion": "ropa", "icono": "remera" } },
+        "c4": { "type": "cat", "settings": { "coleccion": "cargadores", "icono": "cargador" } },
+        "c5": { "type": "cat", "settings": { "coleccion": "baterias", "icono": "bateria" } },
+        "c6": { "type": "cat", "settings": { "coleccion": "perfumes", "icono": "caja" } },
+        "c7": { "type": "cat", "settings": { "coleccion": "pods", "icono": "caja" } },
+        "c8": { "type": "cat", "settings": { "coleccion": "vaso-cafeteros", "icono": "caja" } },
+        "c9": { "type": "cat", "settings": { "coleccion": "medias", "icono": "remera" } },
+        "c10": { "type": "cat", "settings": { "coleccion": "fundas", "icono": "tag" } },
+        "c11": { "type": "cat", "settings": { "coleccion": "zapatillas", "icono": "caja" } }
+      },
+      "block_order": ["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10", "c11"]
+    },
+    "remeras": {
+      "type": "featured-collection",
+      "settings": { "coleccion": "ropa", "titulo": "Remeras oversize", "sub": "Estampas grandes y calce holgado. A pedido, llegan en 2 a 7 días.", "cantidad": 8 }
+    },
+    "tecno": {
+      "type": "featured-collection",
+      "settings": { "coleccion": "tecnologia", "titulo": "Tecnología", "sub": "En caja sellada, con entrega en 48 hs en Corrientes Capital.", "cantidad": 8 }
+    },
+    "mayor": { "type": "wholesale", "settings": {} },
+    "todos": {
+      "type": "featured-collection",
+      "settings": { "titulo": "Todos los productos", "sub": "", "cantidad": 24 }
+    }
+  },
+  "order": ["hero", "perks", "cats", "remeras", "tecno", "mayor", "todos"]
+}

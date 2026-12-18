@@ -1,0 +1,42 @@
+{%- capture wa %}{% render 'wa-number' %}{% endcapture -%}
+<div class="wrap">
+  <div class="page-head"><h1>Tu carrito</h1></div>
+  {%- if cart.item_count == 0 -%}
+    <div class="empty"><b>Tu carrito está vacío</b><a class="btn btn-accent btn-sm" href="{{ routes.all_products_collection_url }}">Seguir comprando</a></div>
+  {%- else -%}
+  <form class="cart-page" action="{{ routes.cart_url }}" method="post">
+    <div class="lines">
+      {%- for item in cart.items -%}
+        <div class="line">
+          {%- if item.image -%}<img class="pimg" src="{{ item.image | image_url: width: 160 }}" alt="" width="64" height="64">{%- else -%}<div class="ph"></div>{%- endif -%}
+          <div>
+            <div class="line-name"><a href="{{ item.url }}" style="text-decoration:none">{{ item.product.title }}</a></div>
+            {%- unless item.product.has_only_default_variant -%}<div class="line-var">{{ item.variant.title }}</div>{%- endunless -%}
+            <label class="sr" for="q{{ forloop.index }}">Cantidad</label>
+            <input class="in" style="width:80px;margin-top:6px" type="number" min="0" id="q{{ forloop.index }}" name="updates[]" value="{{ item.quantity }}">
+          </div>
+          <div class="line-price num">{{ item.final_line_price | money_without_trailing_zeros }}
+            {%- if item.original_line_price > item.final_line_price -%}<div class="line-disc">Ahorrás {{ item.original_line_price | minus: item.final_line_price | money_without_trailing_zeros }}</div>{%- endif -%}
+            <div><a class="rm" href="{{ item.url_to_remove }}">Quitar</a></div>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+    <div class="cart-box">
+      {%- if cart.total_discount > 0 -%}<div class="disc-row"><span>Descuentos</span><span class="num">−{{ cart.total_discount | money_without_trailing_zeros }}</span></div>{%- endif -%}
+      <div class="tot"><span>Total</span><b class="num">{{ cart.total_price | money_without_trailing_zeros }}</b></div>
+      <div class="note">El envío se calcula al finalizar la compra.</div>
+      <button class="btn btn-ghost btn-block" type="submit" name="update">Actualizar cantidades</button>
+      <button class="btn btn-accent btn-block" type="submit" name="checkout">Finalizar compra</button>
+      {%- if wa != blank -%}
+        {%- capture txt -%}Hola {{ shop.name }}! Quiero hacer este pedido:
+{% for item in cart.items %}• {{ item.quantity }} x {{ item.product.title }}{% unless item.product.has_only_default_variant %} [{{ item.variant.title }}]{% endunless %} ({{ item.final_line_price | money_without_trailing_zeros }})
+{% endfor %}Total: {{ cart.total_price | money_without_trailing_zeros }}
+¿Me confirmás disponibilidad y la entrega?{%- endcapture -%}
+        <a class="btn btn-wa btn-block" href="https://wa.me/{{ wa }}?text={{ txt | url_encode }}" target="_blank" rel="noopener">{% render 'icon-whatsapp' %}Enviar pedido por WhatsApp</a>
+      {%- endif -%}
+    </div>
+  </form>
+  {%- endif -%}
+</div>
+{% schema %}{ "name": "Carrito" }{% endschema %}

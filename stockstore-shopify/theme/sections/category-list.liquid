@@ -1,0 +1,31 @@
+<section class="sec wrap">
+  <div class="sec-head"><div><h2>{{ section.settings.titulo }}</h2></div></div>
+  <div class="cats">
+    {%- for b in section.blocks -%}
+      {%- assign c = b.settings.coleccion -%}
+      {%- if c != blank and c.products_count > 0 -%}
+        <a class="cat" href="{{ c.url }}" {{ b.shopify_attributes }}>
+          <span class="cat-ic">{% render 'icon', name: b.settings.icono %}</span>
+          <span><b>{{ c.title }}</b><span>{{ c.products_count }} {% if c.products_count == 1 %}producto{% else %}productos{% endif %}</span></span>
+        </a>
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if section.blocks.size == 0 -%}
+      {%- for c in collections -%}{%- if c.handle != 'all' and c.handle != 'frontpage' and c.products_count > 0 -%}
+        <a class="cat" href="{{ c.url }}"><span class="cat-ic">{% render 'icon', name: 'caja' %}</span><span><b>{{ c.title }}</b><span>{{ c.products_count }} {% if c.products_count == 1 %}producto{% else %}productos{% endif %}</span></span></a>
+      {%- endif -%}{%- endfor -%}
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Categorías",
+  "settings": [{ "type": "text", "id": "titulo", "label": "Título", "default": "Categorías" }],
+  "blocks": [{ "type": "cat", "name": "Categoría", "settings": [
+    { "type": "collection", "id": "coleccion", "label": "Colección" },
+    { "type": "select", "id": "icono", "label": "Ícono", "default": "caja", "options": [
+      { "value": "audio", "label": "Auriculares" }, { "value": "parlante", "label": "Parlante" }, { "value": "remera", "label": "Remera" }, { "value": "cargador", "label": "Cargador" }, { "value": "bateria", "label": "Batería" }, { "value": "tag", "label": "Etiqueta" }, { "value": "caja", "label": "Caja" } ] }
+  ] }],
+  "presets": [{ "name": "Categorías" }]
+}
+{% endschema %}

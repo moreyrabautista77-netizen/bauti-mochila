@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "b1": { "type": "perk", "settings": { "icono": "envio", "texto": "Entrega en menos de 48 hs en Corrientes Capital y envíos a todo el país" } },
+        "b2": { "type": "perk", "settings": { "icono": "garantia", "texto": "1 semana de garantía" } },
+        "b3": { "type": "perk", "settings": { "icono": "pago", "texto": "Mercado Pago, transferencia, efectivo y tarjetas" } }
+      },
+      "block_order": ["b1", "b2", "b3"],
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}

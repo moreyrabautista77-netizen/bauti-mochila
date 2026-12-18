@@ -1,0 +1,49 @@
+{%- capture wa %}{% render 'wa-number' %}{% endcapture -%}
+<section class="may" id="mayoristas" aria-label="Venta por mayor">
+  <div class="wrap">
+    <div class="may-head">
+      <div>
+        <div class="eyebrow">{{ section.settings.eyebrow }}</div>
+        <h2>{{ section.settings.titulo }}</h2>
+        {%- if section.settings.texto != blank -%}<p>{{ section.settings.texto }}</p>{%- endif -%}
+        {%- if section.settings.minimo != blank -%}<p class="may-min">{{ section.settings.minimo }}</p>{%- endif -%}
+      </div>
+      {%- if wa != blank -%}<a class="btn btn-accent" href="https://wa.me/{{ wa }}?text={{ section.settings.mensaje | url_encode }}" target="_blank" rel="noopener">{% render 'icon', name: 'chat' %}{{ section.settings.boton }}</a>{%- endif -%}
+    </div>
+    <div class="may-grid">
+      {%- for product in collections.all.products -%}
+        {%- capture tl %}{% render 'tiers-list', product: product %}{% endcapture -%}
+        {%- if tl != blank -%}
+          <div class="may-card">
+            <b>{{ product.title }}</b>
+            {%- for t in product.tags -%}{%- if t contains 'grupo:' -%}<small class="note" style="color:var(--on-ink-muted)">Se combina con otros productos de "{{ t | remove: 'grupo:' }}"</small>{%- endif -%}{%- endfor -%}
+            <table><tbody>
+              <tr><td>1 unidad</td><td class="num">{{ product.price | money_without_trailing_zeros }}</td></tr>
+              {%- assign rows = tl | split: '|' -%}
+              {%- for r in rows -%}
+                {%- assign p = r | split: ':' -%}{%- assign cant = p[0] | plus: 0 -%}{%- assign tot = p[1] | plus: 0 -%}
+                <tr class="{% if forloop.last %}best{% endif %}"><td>{{ cant }} o más <small class="num">({{ tot | times: 100 | money_without_trailing_zeros }})</small></td><td class="num">{{ tot | times: 100 | divided_by: cant | money_without_trailing_zeros }} c/u</td></tr>
+              {%- endfor -%}
+            </tbody></table>
+            <a class="btn btn-ghost btn-sm" href="{{ product.url }}">Ver producto</a>
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Venta por mayor",
+  "settings": [
+    { "type": "paragraph", "content": "Muestra los productos con etiquetas escala:CANTIDAD:TOTAL (ej. escala:3:19000)." },
+    { "type": "text", "id": "eyebrow", "label": "Etiqueta", "default": "Revendedores y comercios" },
+    { "type": "text", "id": "titulo", "label": "Título", "default": "Comprá por mayor" },
+    { "type": "textarea", "id": "texto", "label": "Texto", "default": "¿Tenés un kiosco, una tienda o revendés? Llevando cantidad pagás menos por unidad. Retirás en Corrientes Capital o te lo enviamos." },
+    { "type": "text", "id": "minimo", "label": "Compra mínima (opcional)" },
+    { "type": "text", "id": "boton", "label": "Texto del botón", "default": "Quiero comprar por mayor" },
+    { "type": "textarea", "id": "mensaje", "label": "Mensaje de WhatsApp", "default": "Hola! Quiero comprar por mayor en StockStore. ¿Me pasás precios y disponibilidad?" }
+  ],
+  "presets": [{ "name": "Venta por mayor" }]
+}
+{% endschema %}

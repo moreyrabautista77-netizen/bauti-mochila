@@ -1,0 +1,34 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "StockStore",
+    "theme_version": "1.0.0",
+    "theme_author": "StockStore",
+    "theme_documentation_url": "https://github.com/moreyrabautista77-netizen/bauti-mochila",
+    "theme_support_url": "https://github.com/moreyrabautista77-netizen/bauti-mochila"
+  },
+  {
+    "name": "Marca",
+    "settings": [
+      { "type": "color", "id": "color_acento", "label": "Color de acento", "default": "#FF6A13" },
+      { "type": "checkbox", "id": "modo_oscuro", "label": "Seguir el modo oscuro del teléfono", "default": false },
+      { "type": "image_picker", "id": "favicon", "label": "Ícono de la pestaña" }
+    ]
+  },
+  {
+    "name": "Contacto",
+    "settings": [
+      { "type": "text", "id": "whatsapp", "label": "WhatsApp", "default": "+54 9 3795 699112" },
+      { "type": "text", "id": "instagram", "label": "Instagram (sin @)", "default": "stockstore.arg" },
+      { "type": "text", "id": "zona", "label": "Zona", "default": "Corrientes Capital, Argentina" }
+    ]
+  },
+  {
+    "name": "Precios",
+    "settings": [
+      { "type": "range", "id": "desc_transferencia", "label": "% de descuento por transferencia (solo se muestra)", "min": 0, "max": 30, "step": 1, "unit": "%", "default": 0, "info": "Para cobrarlo de verdad creá un descuento en Shopify." },
+      { "type": "text", "id": "cuotas_texto", "label": "Texto de cuotas", "info": "Ej: 3 cuotas sin interés" },
+      { "type": "number", "id": "envio_gratis_desde", "label": "Envío gratis desde ($)", "default": 0, "info": "0 = no mostrar la barra. Configurá la tarifa real en Configuración › Envíos." }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+{%- assign img = section.settings.imagen -%}
+{%- assign feat = section.settings.producto -%}
+{%- if feat == blank -%}{%- assign feat = collections.all.products | where: 'available' | first -%}{%- endif -%}
+<section class="hero{% if img %} has-img{% endif %}" {% if img %}style="background-image:url('{{ img | image_url: width: 2000 }}')"{% endif %}>
+  <div class="wrap hero-in">
+    <div>
+      {%- if section.settings.eyebrow != blank -%}<div class="eyebrow">{{ section.settings.eyebrow }}</div>{%- endif -%}
+      <h1>{{ section.settings.titulo | default: shop.name }}</h1>
+      {%- if section.settings.texto != blank -%}<p>{{ section.settings.texto }}</p>{%- endif -%}
+      <a class="btn btn-accent" href="{{ section.settings.boton_link | default: routes.all_products_collection_url }}">{{ section.settings.boton | default: 'Ver productos' }}</a>
+    </div>
+    {%- if img == blank and feat != blank -%}
+      <div class="hero-card">
+        {%- if feat.featured_image -%}<img class="pimg" src="{{ feat.featured_image | image_url: width: 760 }}" alt="{{ feat.title | escape }}" width="380" height="380">{%- endif -%}
+        <div class="hc-row"><span class="hc-name">{{ feat.title }}</span><span class="hc-price num">{{ feat.price | money_without_trailing_zeros }}</span></div>
+        <a class="btn btn-accent btn-sm" href="{{ feat.url }}">Ver producto</a>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Portada",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Etiqueta", "default": "Corrientes Capital" },
+    { "type": "text", "id": "titulo", "label": "Título", "default": "Lo bueno, de alguien que conocés." },
+    { "type": "textarea", "id": "texto", "label": "Texto", "default": "Perfumes, tecnología y ropa elegidos uno por uno. Te lo llevo en 48 hs en Corrientes, con garantía." },
+    { "type": "text", "id": "boton", "label": "Texto del botón", "default": "Ver productos" },
+    { "type": "url", "id": "boton_link", "label": "Link del botón" },
+    { "type": "image_picker", "id": "imagen", "label": "Imagen de fondo (opcional)", "info": "Sin imagen se muestra la tarjeta del producto destacado." },
+    { "type": "product", "id": "producto", "label": "Producto destacado" }
+  ],
+  "presets": [{ "name": "Portada" }]
+}
+{% endschema %}

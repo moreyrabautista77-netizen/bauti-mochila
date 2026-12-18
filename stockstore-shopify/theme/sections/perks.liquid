@@ -1,0 +1,25 @@
+{%- if section.blocks.size > 0 -%}
+<section class="perks" aria-label="Beneficios">
+  <div class="wrap perks-grid">
+    {%- for b in section.blocks -%}
+      <div class="perk" {{ b.shopify_attributes }}>
+        <div class="perk-ic">{% render 'icon', name: b.settings.icono %}</div>
+        <div><b>{{ b.settings.titulo }}</b><span>{{ b.settings.texto }}</span></div>
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Beneficios",
+  "max_blocks": 4,
+  "blocks": [{ "type": "perk", "name": "Beneficio", "settings": [
+    { "type": "select", "id": "icono", "label": "Ícono", "default": "envio", "options": [
+      { "value": "envio", "label": "Envío" }, { "value": "pago", "label": "Pago" }, { "value": "garantia", "label": "Garantía" }, { "value": "regalo", "label": "Regalo" }, { "value": "tag", "label": "Etiqueta" }, { "value": "chat", "label": "Chat" } ] },
+    { "type": "text", "id": "titulo", "label": "Título", "default": "Envíos a todo el país" },
+    { "type": "text", "id": "texto", "label": "Texto" }
+  ] }],
+  "presets": [{ "name": "Beneficios" }]
+}
+{% endschema %}

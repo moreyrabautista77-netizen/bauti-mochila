@@ -1,0 +1,4 @@
+<section class="sec wrap"><div class="sec-head"><div><h2>{{ section.settings.titulo }}</h2></div></div><div class="rte page-rte">{{ section.settings.texto }}</div></section>
+{% schema %}
+{ "name": "Texto", "settings": [{ "type": "text", "id": "titulo", "label": "Título", "default": "Sobre nosotros" }, { "type": "richtext", "id": "texto", "label": "Texto" }], "presets": [{ "name": "Texto" }] }
+{% endschema %}

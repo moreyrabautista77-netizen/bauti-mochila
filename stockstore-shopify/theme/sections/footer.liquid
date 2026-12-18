@@ -1,0 +1,55 @@
+{%- capture wa %}{% render 'wa-number' %}{% endcapture -%}
+{%- assign ig = settings.instagram | remove: '@' | strip -%}
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="{{ routes.root_url }}" style="color:var(--on-ink)">
+          {%- if section.settings.logo != blank -%}<img src="{{ section.settings.logo | image_url: height: 80 }}" alt="{{ shop.name | escape }}" width="{{ section.settings.logo.width | times: 40 | divided_by: section.settings.logo.height }}" height="40">{%- else -%}<span class="wordmark">{{ shop.name }}</span>{%- endif -%}
+        </a>
+        <p style="margin-top:12px;color:var(--on-ink-muted)">{{ section.settings.eslogan }}</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <ul>
+          {%- if wa != blank -%}<li>{% render 'icon', name: 'chat' %}<a href="https://wa.me/{{ wa }}" target="_blank" rel="noopener">{{ settings.whatsapp }}</a></li>{%- endif -%}
+          {%- if ig != blank -%}<li>{% render 'icon', name: 'insta' %}<a href="https://www.instagram.com/{{ ig }}/" target="_blank" rel="noopener">@{{ ig }}</a></li>{%- endif -%}
+          {%- if settings.zona != blank -%}<li>{% render 'icon', name: 'pin' %}<span>{{ settings.zona }}</span></li>{%- endif -%}
+        </ul>
+      </div>
+      <div>
+        <h3>Medios de pago</h3>
+        <div class="chip-list">
+          {%- assign pagos = section.settings.pagos | split: ',' -%}
+          {%- for p in pagos -%}{%- assign pp = p | strip -%}{%- if pp != blank -%}<span class="chip">{{ pp }}</span>{%- endif -%}{%- endfor -%}
+        </div>
+      </div>
+      <div>
+        <h3>Información</h3>
+        {%- for b in section.blocks -%}
+          <details {{ b.shopify_attributes }}><summary>{{ b.settings.titulo }}</summary><p>{{ b.settings.texto }}</p></details>
+        {%- endfor -%}
+        {%- for l in section.settings.menu.links -%}
+          <details><summary><a href="{{ l.url }}">{{ l.title }}</a></summary></details>
+        {%- endfor -%}
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© {{ 'now' | date: '%Y' }} {{ shop.name }}</span><span>{{ powered_by_link }}</span></div>
+  </div>
+</footer>
+{% schema %}
+{
+  "name": "Pie de página",
+  "class": "section-footer",
+  "settings": [
+    { "type": "image_picker", "id": "logo", "label": "Logo" },
+    { "type": "text", "id": "eslogan", "label": "Eslogan", "default": "Stockstore. Lo bueno, de alguien que conocés." },
+    { "type": "text", "id": "pagos", "label": "Medios de pago (separados por coma)", "default": "Mercado Pago, Transferencia, Efectivo, Tarjetas" },
+    { "type": "link_list", "id": "menu", "label": "Menú de políticas (opcional)" }
+  ],
+  "blocks": [{ "type": "politica", "name": "Política", "settings": [
+    { "type": "text", "id": "titulo", "label": "Título", "default": "Envíos" },
+    { "type": "textarea", "id": "texto", "label": "Texto" }
+  ] }]
+}
+{% endschema %}

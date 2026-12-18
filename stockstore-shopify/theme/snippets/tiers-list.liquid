@@ -1,0 +1,15 @@
+{%- comment -%}
+  Devuelve las escalas del producto ordenadas, como "0003:19000|0012:35000".
+  Se cargan como etiquetas del producto: escala:CANTIDAD:TOTAL (ej. escala:3:19000 = 3 por $19.000).
+{%- endcomment -%}
+{%- capture raw -%}
+  {%- for t in product.tags -%}
+    {%- if t contains 'escala:' -%}
+      {%- assign p = t | split: ':' -%}
+      {%- assign pad = '0000' | append: p[1] -%}
+      {%- assign padlen = pad.size | minus: 4 -%}
+      {{- pad | slice: padlen, 4 }}:{{ p[2] }}|
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{{- raw | strip | split: '|' | sort | join: '|' -}}

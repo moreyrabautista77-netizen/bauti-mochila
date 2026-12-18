@@ -1,0 +1,5 @@
+{%- comment -%} Devuelve el número de WhatsApp solo con dígitos (agrega el 9 de celulares de Argentina si falta) {%- endcomment -%}
+{%- assign wa = settings.whatsapp | remove: '+' | remove: ' ' | remove: '-' | remove: '(' | remove: ')' -%}
+{%- assign wa_pre = wa | slice: 0, 3 -%}
+{%- if wa.size == 12 and wa_pre != '549' -%}{%- assign wa_tail = wa | slice: 2, 10 -%}{%- assign wa = '549' | append: wa_tail -%}{%- endif -%}
+{{- wa -}}

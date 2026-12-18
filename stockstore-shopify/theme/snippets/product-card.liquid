@@ -1,0 +1,53 @@
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+  assign choose = false
+  assign elegir = ''
+  for o in product.options_with_values
+    if o.values.size > 1
+      assign choose = true
+      if elegir == ''
+        assign elegir = o.name | downcase
+      else
+        assign elegir = elegir | append: ' y ' | append: o.name | downcase
+      endif
+    endif
+  endfor
+  assign img2 = product.images[1]
+-%}
+<article class="card">
+  <div class="badges">
+    {%- if product.available == false -%}<span class="badge out">Agotado</span>
+    {%- elsif v.compare_at_price > v.price -%}
+      {%- assign off = v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price | floor -%}
+      <span class="badge hot">-{{ off }}%</span>
+    {%- endif -%}
+    {%- if product.tags contains 'a-pedido' -%}<span class="badge">A pedido</span>{%- endif -%}
+  </div>
+  <a class="card-media{% if img2 %} has-uso{% endif %}" href="{{ product.url }}" aria-label="Ver {{ product.title | escape }}">
+    {%- if product.featured_image -%}
+      <div class="gal"><img class="pimg" src="{{ product.featured_image | image_url: width: 600 }}" srcset="{{ product.featured_image | image_url: width: 360 }} 360w, {{ product.featured_image | image_url: width: 600 }} 600w" sizes="(max-width:520px) 50vw, 280px" alt="{{ product.featured_image.alt | default: product.title | escape }}" loading="lazy" width="600" height="600"></div>
+      {%- if img2 -%}<img class="uso" src="{{ img2 | image_url: width: 600 }}" alt="" width="600" height="600" loading="lazy">{%- endif -%}
+    {%- else -%}
+      <div class="ph" role="img" aria-label="{{ product.title | escape }}">{% render 'icon', name: 'caja' %}<span>{{ product.title }}</span></div>
+    {%- endif -%}
+  </a>
+  <a class="card-open" href="{{ product.url }}">
+    <div class="card-body">
+      <div class="card-name">{{ product.title }}</div>
+      {% render 'price', product: product %}
+      {% render 'stock-line', product: product %}
+      {%- for o in product.options_with_values -%}
+        {%- if o.values.size > 1 -%}<div class="card-opts">{{ o.name }}: {{ o.values | join: ' · ' }}</div>{%- endif -%}
+      {%- endfor -%}
+    </div>
+  </a>
+  <div class="card-foot">
+    {%- if product.available == false -%}
+      <button class="btn btn-ghost btn-sm btn-block" disabled>Agotado</button>
+    {%- elsif choose -%}
+      <a class="btn btn-accent btn-sm btn-block" href="{{ product.url }}">Elegir {{ elegir }}</a>
+    {%- else -%}
+      <button class="btn btn-accent btn-sm btn-block" type="button" data-add="{{ v.id }}">Agregar al carrito</button>
+    {%- endif -%}
+  </div>
+</article>

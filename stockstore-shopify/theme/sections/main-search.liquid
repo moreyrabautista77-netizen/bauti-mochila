@@ -1,0 +1,20 @@
+{%- paginate search.results by 24 -%}
+<div class="wrap">
+  <div class="page-head">
+    <h1>{% if search.performed %}Resultados para “{{ search.terms | escape }}”{% else %}Buscar{% endif %}</h1>
+    {%- if search.performed -%}<div class="sub">{{ search.results_count }} {% if search.results_count == 1 %}resultado{% else %}resultados{% endif %}</div>{%- endif -%}
+  </div>
+  {%- if search.performed and search.results_count == 0 -%}
+    <div class="empty"><b>No encontramos nada con “{{ search.terms | escape }}”</b><span>Probá con otra palabra o escribinos y te lo conseguimos.</span><a class="btn btn-accent btn-sm" href="{{ routes.all_products_collection_url }}">Ver todos los productos</a></div>
+  {%- else -%}
+    <div class="grid">
+      {%- for item in search.results -%}
+        {%- if item.object_type == 'product' -%}{% render 'product-card', product: item %}
+        {%- else -%}<article class="card"><a class="card-open" href="{{ item.url }}"><div class="card-body"><div class="card-name">{{ item.title }}</div></div></a></article>{%- endif -%}
+      {%- endfor -%}
+    </div>
+  {%- endif -%}
+  {%- if paginate.pages > 1 -%}<nav class="pagination">{{ paginate | default_pagination: next: '›', previous: '‹' }}</nav>{%- endif -%}
+</div>
+{%- endpaginate -%}
+{% schema %}{ "name": "Búsqueda" }{% endschema %}
