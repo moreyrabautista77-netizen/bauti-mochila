@@ -427,3 +427,11 @@ a.card-open{color:inherit}
 .stock-line.ok{color:var(--ok)}
 .stock-line{font-size:13px;font-weight:700;color:var(--warn);text-transform:uppercase;letter-spacing:.04em}
 .stock-line.ped{color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+/* categorías sobre fondo negro */
+.shopify-section:has(.cats){background:var(--ink);color:var(--on-ink)}
+.shopify-section:has(.cats) .sec{padding-block:40px}
+.shopify-section:has(.cats) .cat{background:#141518;border-color:#26272c}
+.shopify-section:has(.cats) .cat:hover{border-color:var(--accent)}
+.shopify-section:has(.cats) .cat b{color:var(--on-ink)}
+.shopify-section:has(.cats) .cat>span:last-child>span,.shopify-section:has(.cats) .cat::after{color:var(--on-ink-muted)}
+.shopify-section:has(.cats) .cat-ic{background:#0B0B0C;border:1px solid #26272c}
