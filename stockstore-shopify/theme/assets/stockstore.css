@@ -425,3 +425,5 @@ a.card-open{color:inherit}
 .drawer-body .empty{margin-top:8px}
 .spin{opacity:.55;pointer-events:none}
 .stock-line.ok{color:var(--ok)}
+.stock-line{font-size:13px;font-weight:700;color:var(--warn);text-transform:uppercase;letter-spacing:.04em}
+.stock-line.ped{color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
