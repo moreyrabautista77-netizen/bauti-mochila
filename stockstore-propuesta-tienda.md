@@ -1,8 +1,8 @@
 # StockStore: propuesta de títulos, descripciones y diseño
 
-Fecha: 18/12/2026 · Tienda: stockstorear.myshopify.com · 21 productos activos
+Fecha: 18/12/2026 · Tienda: stockstorear.myshopify.com · 20 productos activos
 
-**Estado:** portada ajustada y guardada en el tema (sin publicar). Productos y descuentos: pendientes de tu OK.
+**Estado (18/12/2026, 20:50):** 20 productos con título, descripción y SEO nuevos aplicados en la tienda. 7 descuentos automáticos creados (desde hoy 20:50, sin fecha de fin). Portada guardada en el tema, **sin publicar**.
 
 Confirmado por vos: **AirPods y vaso no son originales.**
 
@@ -163,7 +163,7 @@ Títulos: Remera Oversize "[Nombre]" – Algodón pesado – A pedido (S a XXL)
 > Entrega en Corrientes Capital · Envíos a todo el país.
 
 "Algodón pesado" es [Suposición]: confirmá el gramaje o la tela.
-Hoy las 6 remeras tienen stock 0 y **no se pueden comprar desde la web** (salen "agotadas"). Si son a pedido, hay que activar "seguir vendiendo sin stock" en sus variantes.
+Corrección: las 6 remeras ya tienen activado "seguir vendiendo sin stock", así que se pueden comprar a pedido aunque figuren con stock 0.
 
 ## 6. Descuentos por cantidad (pedido anterior)
 
