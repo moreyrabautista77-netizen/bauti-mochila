@@ -30,7 +30,7 @@
         "c5": { "type": "cat", "settings": { "coleccion": "baterias", "icono": "bateria" } },
         "c6": { "type": "cat", "settings": { "coleccion": "perfumes", "icono": "caja" } },
         "c7": { "type": "cat", "settings": { "coleccion": "pods", "icono": "caja" } },
-        "c8": { "type": "cat", "settings": { "coleccion": "vaso-cafeteros", "icono": "caja" } },
+        "c8": { "type": "cat", "settings": { "coleccion": "vasos-cafeteros", "icono": "caja" } },
         "c9": { "type": "cat", "settings": { "coleccion": "medias", "icono": "remera" } },
         "c10": { "type": "cat", "settings": { "coleccion": "fundas", "icono": "tag" } },
         "c11": { "type": "cat", "settings": { "coleccion": "zapatillas", "icono": "caja" } }

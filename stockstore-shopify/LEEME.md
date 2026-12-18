@@ -24,7 +24,7 @@ La tienda del artifact de StockStore pasada a Shopify: tema propio con el mismo 
    | Fundas | Tipo = Fundas |
    | Auriculares | Tipo = Auriculares |
    | Cargadores | Tipo = Cargadores |
-   | Vaso cafeteros | Tipo = Vaso cafeteros |
+   | Vasos cafeteros | Tipo = Vaso cafeteros |
    | Tecnología | Tipo = Auriculares **o** Tipo = Cargadores (*cualquier condición*) |
 
    Perfumes, Pods, Parlantes y Baterías estaban en el artifact pero sin productos; creálas cuando tengas productos y aparecen solas.
