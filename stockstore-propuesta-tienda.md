@@ -1,0 +1,170 @@
+# StockStore: propuesta de títulos, descripciones y diseño
+
+Fecha: 18/12/2026 · Tienda: stockstorear.myshopify.com · 21 productos activos
+
+**Todavía no se cambió nada en la tienda.** Este archivo es el borrador para que lo apruebes.
+
+---
+
+## 1. Lectura del mercado (con nivel de confianza)
+
+- **[Cierto]** Tu ventaja real no es el precio de catálogo, es **cercanía + velocidad**: "entrega en 48 hs en Corrientes Capital", trato por WhatsApp, precio por cantidad. La web tiene que vender eso, no competir contra Mercado Libre en surtido.
+- **[Cierto]** Tenés dos negocios mezclados: **(a) minorista** (zapatillas usadas de básquet, remeras a pedido, tecnología) y **(b) reventa por cantidad** (medias, fundas, vasos, auriculares con escala de precios). El tema ya tiene la sección "Comprá por mayor", y está bien que la tenga.
+- **[Probable]** En Argentina, a fin de 2026, el comprador online de estas categorías mira tres cosas antes que la foto: **precio en transferencia vs. tarjeta, cuotas y tiempo de entrega**. Tus remeras ya lo dicen ($28.900 transferencia / $32.000 tarjeta); el resto de los productos no.
+- **[Probable]** Las zapatillas usadas de básquet (Kobe, Melo, Jordan, Dame) son un nicho de coleccionista/jugador: compran por **talle exacto, estado y fotos reales de la suela y del interior**. Ahí una foto "profesional" generada vale menos que una foto real con buena luz.
+- **[Suposición]** Las fundas y medias rinden más como **pack** que como unidad: los títulos deberían nombrar el pack ("Pack x3", "Pack x12") porque es lo que la gente busca para revender o regalar.
+
+## 2. Riesgos que hay que resolver antes de "profesionalizar"
+
+1. **AirPods Pro 2 a $22.000.** [Probable] Un AirPods Pro 2 original en Argentina cuesta varias veces eso. Si no es original, venderlo con el nombre y la imagen de Apple, y encima como producto principal del hero de la portada, es vender una imitación con marca ajena. Shopify y Mercado Pago cierran cuentas por eso. Propuesta: título genérico y aclarar que no es Apple original (abajo está redactado así). Si son originales, avisame y lo cambio.
+2. **"Medias Nike originales"** a $7.000 el par. Si no podés probar que son originales, saco la palabra "originales".
+3. **Remeras con Kobe, LeBron, Rodman y "Champion".** [Probable] Son imágenes de personas reales y marcas. Es habitual en el rubro, pero es el producto con más riesgo de que te lo bajen. No lo toco; te aviso.
+4. **La portada dice "Perfumes"** y tiene categorías que no existen (parlantes, baterías, perfumes, pods). Promete cosas que no vendés y lleva a páginas vacías.
+
+## 3. Fotos
+
+No voy a generar fotos con IA de tus productos:
+- Las zapatillas son **usadas y únicas**. Una foto generada no muestra el estado real, y si el par llega distinto, el comprador tiene razón en reclamar.
+- Las de marcas (Apple, Nike, Stanley) serían imágenes inventadas de productos de otro.
+
+Lo que sí rinde, con el celular:
+- Fondo liso (cartulina blanca o gris), luz de ventana de costado, sin flash.
+- Zapatillas: 6 fotos. Lateral, otro lateral, frente, talón, **suela** e **interior con la etiqueta del talle**.
+- Pack de medias/fundas: una foto del pack completo abierto en abanico + una de detalle.
+- Mismo encuadre y fondo en todo el catálogo: eso hace que se vea "profesional" más que cualquier filtro.
+
+Si me pasás las fotos, las subo y las ordeno en cada producto.
+
+## 4. Diseño de la página
+
+**Mi elección: quedarte con el tema actual (`stockstore-tema`) y arreglarlo, no cambiar de formato.** Ya es oscuro con naranja (#ff6a13), mobile-first, con carrito lateral, escalas de precio y WhatsApp. Pasarte a Horizon u otro tema es rehacer todo para ganar poco.
+
+Cambios propuestos, mismos colores (fondo #141518 / #26272c, acento naranja #ff6a13, verde #3dbe7a para "en stock"):
+1. **Hero:** sacar "Perfumes". Texto nuevo: *"Zapatillas, tecnología y básicos que se venden por cantidad. Te lo llevo en 48 hs en Corrientes."* Producto destacado: una zapatilla o el pack de fundas, **no** los AirPods.
+2. **Categorías:** dejar solo las que tienen productos (Zapatillas, Ropa, Tecnología, Medias, Fundas, Vasos). Zapatillas primero: es lo de mayor ticket.
+3. **Precio de transferencia visible** en la tarjeta de producto ("$X por transferencia") en todos los productos, no solo en las remeras.
+4. **Banda de confianza** arriba del todo: "Entrega 48 hs Corrientes · Envíos a todo el país · Garantía 7 días · Respondemos por WhatsApp".
+5. Sección "Comprá por mayor" más arriba, justo después de las categorías: es tu diferencial frente a Mercado Libre.
+
+## 5. Títulos y descripciones nuevos
+
+Formato de título: **Producto + dato decisivo (talle / pack / compatibilidad)**. Sin emojis en el título (no se indexan bien y se ven desprolijos en la grilla).
+
+### Zapatillas (usadas, 1 unidad)
+
+Descripción modelo (se adapta a cada par):
+
+> **[Modelo] – Talle [X] ARG / [Y] US**
+> Estado: [Seminuevas / Poco uso / Excelente estado]. Las fotos son del par que te llevás, sin filtros.
+> - Talle: [X] ARG · [Y] US
+> - Color: [color]
+> - Ideal para: básquet indoor y uso diario
+>
+> **Único par disponible.** Si es tu talle, no lo dejes pasar.
+> Entrega en menos de 48 hs en Corrientes Capital · Envíos a todo el país.
+> ¿Dudas con el talle? Escribinos por WhatsApp y te mandamos medidas de plantilla.
+
+| Actual | Título propuesto | Precio |
+|---|---|---|
+| Tatum Jordan 2 Vortex – Talle 43 ARG | Jordan Tatum 2 "Vortex" – Talle 43 ARG / 10.5 US – Seminuevas | $180.000 |
+| Melo 3 Team Red – Talle 42,5 ARG | Melo 3 "Team Red" – Talle 42,5 ARG / 9.5 US – Poco uso | $110.000 |
+| Dame 9 – Talle 44,5 ARG | Adidas Dame 9 – Talle 44,5 ARG / 11.5 US | $85.000 |
+| Jordan Stay Loyal 2 – Talle 44,5 ARG | Jordan Stay Loyal 2 – Talle 44,5 ARG / 10.5 US – Poco uso | $90.000 |
+| Nike Melo 1 Tan & Orange Talle 42.5 – Poco Uso | Nike Melo 1 "Tan & Orange" – Talle 42,5 ARG / 9.5 US – Poco uso | $110.000 |
+| Nike Mamba Rage Bright Mango Talle 42 – Excelente estado | Nike Mamba Rage "Bright Mango" – Talle 42 ARG / 9.5 US – Excelente estado | $75.000 |
+| Nike Kobe Mamba Rage Dark Grey 🐍 \| Talle 42 | Nike Mamba Rage "Dark Grey" – Talle 42 ARG / 9.5 US | $75.000 |
+
+Ojo: en "Jordan Stay Loyal 2" la tienda dice 44,5 ARG = 10.5 US, y en "Dame 9" 44,5 ARG = 11.5 US. Una de las dos equivalencias está mal; confirmá cuál.
+
+### Medias
+
+**Título:** Medias Nike Everyday 3/4 – Por par o pack x3 / x12
+**Título:** Medias Adidas 3/4 – Por par o pack x3 / x12
+
+> **Medias deportivas [Marca] 3/4**
+> Puño acolchado, tela que respira y caña 3/4 que no se baja. Para entrenar, jugar o usar todos los días.
+>
+> **Cuantas más llevás, menos pagás:**
+> - 1 par: $7.000
+> - Pack x3: $19.000 ($6.333 c/u)
+> - Pack x12: $35.000 ($2.917 c/u). Ideal para revender o para todo el equipo.
+>
+> Podés combinar Nike y Adidas para llegar al pack.
+> Entrega en menos de 48 hs en Corrientes Capital · Envíos a todo el país.
+
+### Fundas
+
+**Título:** Fundas para iPhone 11 a 17 – Por unidad o pack x5 / x10 / x15
+
+> **Fundas para iPhone, del 11 al 17**
+> Buen calce, bordes que protegen la cámara y la pantalla, y diseños que se venden solos.
+>
+> **Precio por cantidad:**
+> - 1 funda: $5.000
+> - Pack x5: $17.500 ($3.500 c/u)
+> - Pack x10: $30.000 ($3.000 c/u)
+> - Pack x15: $40.500 ($2.700 c/u)
+>
+> Para revendedores y kioscos: armá el pack con los modelos que más salen en tu zona.
+> Entrega en menos de 48 hs en Corrientes Capital · Envíos a todo el país.
+
+(Recomendación aparte: hoy es un solo producto con 57 unidades sin variantes de modelo. El comprador no puede elegir "iPhone 13" desde la web. Conviene crear variantes por modelo.)
+
+### Vaso
+
+**Título:** Vaso térmico cafetero con sensor de temperatura – Negro / Rojo
+
+[Probable] Si no es Stanley original, "Stanley" en el título tiene el mismo problema que los AirPods. Tu descripción actual ya dice "estilo Stanley", y yo lo dejaría así.
+
+> **Vaso térmico cafetero con sensor de temperatura**
+> Tocás la tapa y te muestra a cuántos grados está tu café. Mantiene la bebida caliente o fría, no gotea y entra en el portavasos del auto.
+> - Colores: Negro y Rojo
+> - $14.000 · **llevando 2, $12.000 c/u** (ideal para regalar)
+>
+> Entrega en menos de 48 hs en Corrientes Capital · Envíos a todo el país.
+
+### Tecnología
+
+**Título:** Auriculares inalámbricos tipo Pro 2 – Cancelación de ruido · iPhone y Android
+(Si son originales Apple: "AirPods Pro 2 – Originales, caja sellada".)
+
+> **Auriculares inalámbricos con cancelación de ruido**
+> Estuche de carga inalámbrica, cancelación activa de ruido, modo ambiente y conexión rápida con iPhone y Android.
+> **No es un producto Apple original.** *(sacar esta línea solo si lo son)*
+> - Caja sellada · Garantía 7 días
+> - $22.000 · llevando 2, $20.000 c/u
+>
+> Entrega en menos de 48 hs en Corrientes Capital · Envíos a todo el país.
+
+**Título:** Cargador USB-C 20W + cable USB-C a Lightning – iPhone 8 a 14
+**Título:** Cargador USB-C 20W + cable USB-C a USB-C – iPhone 15 en adelante, iPad y Android
+
+(La potencia "20W" es [Suposición]: confirmá la de la caja; si no la sabés, la saco.)
+
+> **Combo de carga rápida: cargador de pared USB-C + cable [Lightning / USB-C]**
+> Cargá tu [iPhone 8 a 14 / iPhone 15 en adelante, iPad o Android] más rápido que con un cargador común.
+> - Caja sellada · Garantía 7 días
+> - $13.000
+>
+> Entrega en menos de 48 hs en Corrientes Capital · Envíos a todo el país.
+
+### Remeras oversize (6, a pedido)
+
+Títulos: Remera Oversize "[Nombre]" – Algodón pesado – A pedido (S a XXL)
+
+> **Remera oversize "[Nombre]"**
+> Corte oversize, hombro caído, estampa grande al frente.
+> - Talles: S · M · L · XL · XXL (guía de talles en las fotos)
+> - **$28.900 por transferencia o efectivo** · $32.000 con tarjeta o Mercado Pago
+> - **A pedido:** llega en 2 a 7 días. Se reserva con seña de $15.000.
+> - 10% OFF si ya nos compraste.
+>
+> Entrega en Corrientes Capital · Envíos a todo el país.
+
+"Algodón pesado" es [Suposición]: confirmá el gramaje o la tela.
+Hoy las 6 remeras tienen stock 0 y **no se pueden comprar desde la web** (salen "agotadas"). Si son a pedido, hay que activar "seguir vendiendo sin stock" en sus variantes.
+
+## 6. Descuentos por cantidad (pedido anterior)
+
+Los 7 montos que pasaste **están bien**. Coinciden con las escalas que ya tenés cargadas en las etiquetas de cada producto (por ejemplo, 12 medias × $7.000 = $84.000 → $35.000, o sea $4.083 menos por par). Lo que te dije antes estaba mal.
+Con 12 medias, Shopify aplica solo "Medias x12" si ninguno de los dos se combina con otros descuentos de producto, porque es el que más descuenta. Así es como los voy a crear.
