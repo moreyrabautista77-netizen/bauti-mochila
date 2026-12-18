@@ -2,7 +2,9 @@
 
 Fecha: 18/12/2026 · Tienda: stockstorear.myshopify.com · 21 productos activos
 
-**Todavía no se cambió nada en la tienda.** Este archivo es el borrador para que lo apruebes.
+**Estado:** portada ajustada y guardada en el tema (sin publicar). Productos y descuentos: pendientes de tu OK.
+
+Confirmado por vos: **AirPods y vaso no son originales.**
 
 ---
 
@@ -19,7 +21,7 @@ Fecha: 18/12/2026 · Tienda: stockstorear.myshopify.com · 21 productos activos
 1. **AirPods Pro 2 a $22.000.** [Probable] Un AirPods Pro 2 original en Argentina cuesta varias veces eso. Si no es original, venderlo con el nombre y la imagen de Apple, y encima como producto principal del hero de la portada, es vender una imitación con marca ajena. Shopify y Mercado Pago cierran cuentas por eso. Propuesta: título genérico y aclarar que no es Apple original (abajo está redactado así). Si son originales, avisame y lo cambio.
 2. **"Medias Nike originales"** a $7.000 el par. Si no podés probar que son originales, saco la palabra "originales".
 3. **Remeras con Kobe, LeBron, Rodman y "Champion".** [Probable] Son imágenes de personas reales y marcas. Es habitual en el rubro, pero es el producto con más riesgo de que te lo bajen. No lo toco; te aviso.
-4. **La portada dice "Perfumes"** y tiene categorías que no existen (parlantes, baterías, perfumes, pods). Promete cosas que no vendés y lleva a páginas vacías.
+4. **La portada decía "Perfumes"**, que no vendés. Además tenía 4 categorías configuradas que no existen (parlantes, baterías, perfumes, pods). No se veían, porque el tema oculta las vacías, pero las saqué igual.
 
 ## 3. Fotos
 
@@ -114,7 +116,7 @@ Ojo: en "Jordan Stay Loyal 2" la tienda dice 44,5 ARG = 10.5 US, y en "Dame 9" 4
 
 **Título:** Vaso térmico cafetero con sensor de temperatura – Negro / Rojo
 
-[Probable] Si no es Stanley original, "Stanley" en el título tiene el mismo problema que los AirPods. Tu descripción actual ya dice "estilo Stanley", y yo lo dejaría así.
+No es Stanley original: se saca "Stanley" del título y de la descripción.
 
 > **Vaso térmico cafetero con sensor de temperatura**
 > Tocás la tapa y te muestra a cuántos grados está tu café. Mantiene la bebida caliente o fría, no gotea y entra en el portavasos del auto.
@@ -126,11 +128,10 @@ Ojo: en "Jordan Stay Loyal 2" la tienda dice 44,5 ARG = 10.5 US, y en "Dame 9" 4
 ### Tecnología
 
 **Título:** Auriculares inalámbricos tipo Pro 2 – Cancelación de ruido · iPhone y Android
-(Si son originales Apple: "AirPods Pro 2 – Originales, caja sellada".)
 
 > **Auriculares inalámbricos con cancelación de ruido**
 > Estuche de carga inalámbrica, cancelación activa de ruido, modo ambiente y conexión rápida con iPhone y Android.
-> **No es un producto Apple original.** *(sacar esta línea solo si lo son)*
+> **No es un producto Apple original.**
 > - Caja sellada · Garantía 7 días
 > - $22.000 · llevando 2, $20.000 c/u
 >
@@ -168,3 +169,10 @@ Hoy las 6 remeras tienen stock 0 y **no se pueden comprar desde la web** (salen 
 
 Los 7 montos que pasaste **están bien**. Coinciden con las escalas que ya tenés cargadas en las etiquetas de cada producto (por ejemplo, 12 medias × $7.000 = $84.000 → $35.000, o sea $4.083 menos por par). Lo que te dije antes estaba mal.
 Con 12 medias, Shopify aplica solo "Medias x12" si ninguno de los dos se combina con otros descuentos de producto, porque es el que más descuenta. Así es como los voy a crear.
+
+Nombres visibles en el checkout: "AirPods x2" pasa a **"Auriculares x2"** y "Vaso x2" queda igual.
+
+## 7. Lo que falta aunque cambie el título
+
+- [Probable] Las fotos de los auriculares muestran una caja con estética Apple. Cambiar el título baja el riesgo, pero no lo elimina mientras la foto principal sea esa caja. Lo ideal es una foto propia de los auriculares fuera de la caja, o de una caja sin logo.
+- La dirección de la página (`/products/airpods-pro-2`) y la etiqueta "AirPods" en el texto alternativo de las fotos también se cambian.
