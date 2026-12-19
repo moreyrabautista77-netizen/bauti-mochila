@@ -222,3 +222,10 @@ Portada publicada en vivo.
 - "Nike Melo 1" era Puma MB.01: renombrada a Puma MB.01 "Tan & Orange", pasada de la colección Nike a Puma, nueva URL con redirección.
 - Fotos de catálogo agregadas como referencia del modelo, después de las fotos del par real y aclarado en la descripción: Puma MB.01 (4), Mamba Rage Bright Mango (1), Mamba Rage Dark Grey (2), Puma Melo 3 (3), Jordan Tatum 2 (3).
 - Medias Adidas: se sacó la foto recortada (tenía restos del fondo); vuelve la original primero.
+
+## 14. Fotos de catálogo primero y fotos enteras en el cuadrado (19/12/2026, publicado)
+
+- En las 5 zapatillas con fotos de catálogo (MB.01, Bright Mango, Dark Grey, Melo 3, Tatum 2), las fotos de referencia pasaron a ser las primeras. La descripción arranca aclarando cuántas son de referencia y que el par real es usado y se ve en las fotos siguientes.
+- Tema: las fotos de producto y de las tarjetas de marca se muestran enteras dentro del cuadrado (sin recorte, con margen) y el fondo blanco se funde con el gris de la tarjeta.
+- Menú: el link de la categoría activa ya no queda invisible.
+- Pendiente: foto de catálogo para la Adidas Dame 9; revisar que la foto de referencia de la Bright Mango sea la misma combinación de colores.
