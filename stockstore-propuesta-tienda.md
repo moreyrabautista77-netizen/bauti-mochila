@@ -275,3 +275,10 @@ Portada publicada en vivo.
 - Las 6 remeras tienen ahora la opción "Color": Negro (los talles que ya existían) y Blanco (5 talles nuevos por remera, 30 en total).
 - Blanco: $28.000, tachado $35.000, a pedido (se puede comprar sin stock), igual que el negro.
 - No hay fotos de las remeras blancas: al elegir Blanco se sigue viendo la foto negra hasta que se suban.
+
+## 22. Pistola de agua eléctrica (19/12/2026)
+
+- Producto nuevo en Tecnología (`/products/pistola-de-agua-electrica`), tipo "Juguetes", con la foto y el video del usuario.
+- $30.000 la unidad. Descuentos automáticos activos: x3 $23.000 c/u, x5 $20.000 c/u, x10 $18.000 c/u (no se combinan; aplica el mayor). Tags escala para la tabla y "Comprá por mayor".
+- Sin control de stock (no se informó cantidad).
+- Tema: la galería de producto ahora muestra videos (guardado; publicar aparte).
