@@ -193,7 +193,7 @@ Portada publicada en vivo.
 - Menú "Menú StockStore" en el header.
 - Pendiente: definir la marca de "Melo 3 Team Red"; fotos con fondo liso; foto de los auriculares sin la caja estilo Apple.
 
-## 10. Estilo simple tipo Undefeated (19/12/2026, guardado sin publicar)
+## 10. Estilo simple tipo Undefeated (19/12/2026, publicado)
 
 - Fotos: 13 productos con fondo gris claro liso como primera foto (6 zapatillas, 6 remeras, medias Adidas). Las originales quedan después.
 - Sin fondo nuevo (la foto no sirve, hay que sacarla de nuevo): Adidas Dame 9 (mano en todas), fundas (pila en caja), medias Nike (mano), los 2 cargadores y los auriculares (cajas con estética Apple), vaso (logo Stanley visible).
