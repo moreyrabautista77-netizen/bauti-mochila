@@ -208,3 +208,9 @@ Portada publicada en vivo.
 - Portada: Tecnología → Zapatillas → Zapatillas por marca → Ropa → Comprá por mayor. Se sacó el bloque "Tendencia".
 - Fotos: las 13 con fondo liso se rehicieron con sombra pegada al contorno (ya no flotan) y se borraron las versiones anteriores.
 - Siguen inclinadas por la foto original: Jordan Tatum 2 y Nike Bright Mango.
+
+## 12. Fundas y Medias como categorías propias (19/12/2026)
+
+- Tecnología: combos de cargador (2), auriculares y vaso térmico. Fundas: su propia categoría. Medias: su propia categoría (Nike y Adidas). Ropa: solo las 6 remeras.
+- Menú: Tecnología, Fundas, Zapatillas, Ropa, Medias (ya en vivo).
+- Portada: Tecnología → Fundas → Zapatillas → por marca → Ropa → Medias → Comprá por mayor (guardada, falta publicar).
