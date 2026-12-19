@@ -333,3 +333,4 @@ Portada publicada en vivo.
 - Dark Grey: la foto sobre madera es del par real (confirmado por el dueño); descripción actualizada.
 - Tatum 2: borradas la foto de catálogo del talón y la primera foto real (sillón), a pedido.
 - Página de producto: las zapatillas recortadas (archivos zapa-*.png) se ven sobre cuadrado blanco.
+- Tarjetas de zapatillas con foto recortada (zapa-*.png): fondo blanco (publicado).
