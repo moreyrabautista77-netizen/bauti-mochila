@@ -192,3 +192,11 @@ Portada publicada en vivo.
 - "Comprá por marca" con tarjetas de foto: colecciones Nike, Jordan y Adidas (ordenadas por precio, de mayor a menor).
 - Menú "Menú StockStore" en el header.
 - Pendiente: definir la marca de "Melo 3 Team Red"; fotos con fondo liso; foto de los auriculares sin la caja estilo Apple.
+
+## 10. Estilo simple tipo Undefeated (19/12/2026, guardado sin publicar)
+
+- Fotos: 13 productos con fondo gris claro liso como primera foto (6 zapatillas, 6 remeras, medias Adidas). Las originales quedan después.
+- Sin fondo nuevo (la foto no sirve, hay que sacarla de nuevo): Adidas Dame 9 (mano en todas), fundas (pila en caja), medias Nike (mano), los 2 cargadores y los auriculares (cajas con estética Apple), vaso (logo Stanley visible).
+- Tema: header blanco con "STOCKSTORE" en texto, menú en mayúsculas chicas, tarjetas sin borde ni botón (foto, nombre, precio), botones negros, banda mayorista y pie en claro. Naranja solo en descuentos y precios por cantidad.
+- Portada: se sacaron "Beneficios" y "Todos los productos".
+- Videos: el tema no muestra videos en la ficha y no hay videos propios. No se usan videos de internet ni generados.
