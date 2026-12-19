@@ -282,3 +282,9 @@ Portada publicada en vivo.
 - $30.000 la unidad. Descuentos automáticos activos: x3 $23.000 c/u, x5 $20.000 c/u, x10 $18.000 c/u (no se combinan; aplica el mayor). Tags escala para la tabla y "Comprá por mayor".
 - Sin control de stock (no se informó cantidad).
 - Tema: la galería de producto ahora muestra videos (guardado; publicar aparte).
+
+## 23. Oferta navideña en la portada (19/12/2026, guardado sin publicar)
+
+- Sección nueva "Oferta navideña" (`sections/navidad.liquid`) primera en la portada: fondo rojo y verde, guirnalda de luces, nieve que cae, cinta dorada "Oferta navideña", precios x3/x5/x10 y botones "Ver oferta" y "Pedir por WhatsApp". El producto se cambia desde el editor del tema.
+- Etiqueta "🎄 Oferta navideña" en la tarjeta de cualquier producto con el tag `Navidad` (hoy solo la pistola).
+- No se inventó un precio tachado: la "oferta" son los precios por cantidad reales.
