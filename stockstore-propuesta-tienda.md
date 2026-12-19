@@ -269,3 +269,9 @@ Portada publicada en vivo.
 - Vaso térmico cafetero: archivado (recuperable desde Productos → Archivados). Descuento "Vaso x2" desactivado. Texto de Tecnología en la portada sin "vaso térmico" (publicado). La colección "Vasos Cafeteros" quedó sin productos visibles y fuera del menú; la herramienta no permite despublicarla, se puede hacer desde el admin.
 - 14 fotos de catálogo agrandadas con Real-ESRGAN x4 (de 256–500 px a 1024–2000 px) y reemplazadas en el mismo lugar: Tatum 2 (3), Melo 3 (3), MB.01 (2), Bright Mango (1), Dark Grey (1), remeras Lebron Smoke (2) y Kobe 24 (2).
 - No se pasaron por IA las fotos reales de los pares usados (la IA inventa detalle). Tampoco la foto de la Dark Grey sobre madera, por si es del par real.
+
+## 21. Remeras con color Negro o Blanco (19/12/2026, en vivo)
+
+- Las 6 remeras tienen ahora la opción "Color": Negro (los talles que ya existían) y Blanco (5 talles nuevos por remera, 30 en total).
+- Blanco: $28.000, tachado $35.000, a pedido (se puede comprar sin stock), igual que el negro.
+- No hay fotos de las remeras blancas: al elegir Blanco se sigue viendo la foto negra hasta que se suban.
