@@ -314,3 +314,4 @@ Portada publicada en vivo.
 - Borroneados: comprobantes (nombres completos, CUIT, CVU/CBU), @ de Instagram y foto de perfil. Recortada la tira de miniaturas de las historias.
 - No se publicaron las de AirPods, JBL, Victoria's Secret ni la funda con la manzana.
 - Título y bajada de "Capturas de clientes" quitados a pedido (publicado).
+- Sección "Lo que dicen los clientes" quitada de la portada a pedido (publicado). Quedan solo las capturas, sin título. Las fotos siguen en Archivos.
