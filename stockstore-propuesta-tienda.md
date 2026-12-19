@@ -302,3 +302,8 @@ Portada publicada en vivo.
 - Tarjetas: foto en `cover`, sin margen (recorta un poco arriba y abajo en fotos verticales).
 - Página de producto: foto completa (`contain`) sin margen.
 - Reseñas: fotos cuadradas.
+
+## 26. Zapatillas con movimiento y más reseñas (19/12/2026, publicado)
+
+- Tarjetas de zapatillas: foto entera (contain, 9% de margen, fondo blanco) con flotación suave; zoom al pasar el mouse. Se respeta "reducir movimiento".
+- Reseñas: 5 tarjetas (Facu, Seba texto, Kobe, Lebron, medias). No se usaron capturas con comprobantes ni productos de Apple, JBL o Victoria's Secret.
