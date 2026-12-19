@@ -326,3 +326,10 @@ Portada publicada en vivo.
 - La primera foto de las 6 zapatillas ahora es la misma foto recortada (PNG sin fondo, centrada). Se borró la versión anterior con fondo blanco/gris; la cantidad de "fotos de referencia" de cada descripción no cambia.
 - Tarjetas de zapatillas: fondo oscuro, foto entera y centrada, sin margen blanco.
 - Página de producto (menos Ropa): foto entera (`contain`), centrada, sobre fondo oscuro; ya no se recorta.
+
+## 30. Fotos de catálogo quitadas y fondo blanco en página de zapatillas (19/12/2026, publicado)
+
+- Melo 3, Bright Mango: sin fotos de catálogo; solo fotos del par real, descripción actualizada.
+- Dark Grey: la foto sobre madera es del par real (confirmado por el dueño); descripción actualizada.
+- Tatum 2: borradas la foto de catálogo del talón y la primera foto real (sillón), a pedido.
+- Página de producto: las zapatillas recortadas (archivos zapa-*.png) se ven sobre cuadrado blanco.
