@@ -340,7 +340,7 @@ Portada publicada en vivo.
 - La tarifa "Estándar" de $5.555 (mercado Argentina, envíos gestionados por mercado) pasó a "Envío a coordinar por WhatsApp", $0, con la aclaración de que el costo se calcula por provincia y se paga aparte.
 - Pendiente: precios por provincia (el dueño tiene que pasar la lista).
 
-## 32. Navidad automática y políticas (19/12/2026)
+## 32. Navidad automática y políticas (19/12/2026, Navidad publicada)
 
 - Tema (guardado, sin publicar): el cartel "Pedí antes del 23/12" se oculta solo desde el 24/12; la sección y la etiqueta navideña se ocultan solas desde el 26/12.
 - Políticas de reembolso y envío redactadas en `politicas-tienda.md` (la herramienta no tiene permiso para cargarlas; se pegan a mano).
