@@ -319,3 +319,4 @@ Portada publicada en vivo.
 ## 28. Galería de producto sin bordes (19/12/2026, publicado)
 
 - En la página de producto, las fotos llenan el cuadrado (`cover`) en todo menos Ropa. Recorta arriba y abajo en fotos verticales.
+- Zapatillas: se quitó la animación de flotación y el zoom; quedan quietas y centradas (publicado).
