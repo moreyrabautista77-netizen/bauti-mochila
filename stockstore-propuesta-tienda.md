@@ -288,3 +288,11 @@ Portada publicada en vivo.
 - Sección nueva "Oferta navideña" (`sections/navidad.liquid`) primera en la portada: fondo rojo y verde, guirnalda de luces, nieve que cae, cinta dorada "Oferta navideña", precios x3/x5/x10 y botones "Ver oferta" y "Pedir por WhatsApp". El producto se cambia desde el editor del tema.
 - Etiqueta "🎄 Oferta navideña" en la tarjeta de cualquier producto con el tag `Navidad` (hoy solo la pistola).
 - No se inventó un precio tachado: la "oferta" son los precios por cantidad reales.
+
+## 24. Navidad, reseñas, auriculares y mensajes (19/12/2026, tema guardado sin publicar)
+
+- Barra superior: "Pedí antes del 23/12 y lo tenés para Navidad en Corrientes".
+- Sección "Lo que dicen los clientes" con 3 fotos reales recortadas sin nombres completos, CUIT, CVU ni comprobantes. Solo una frase textual ("Buen producto bro 💪").
+- Auriculares: nueva foto única (sin nombre de marca visible); se borraron las 2 anteriores. No se subió la foto con "AirPods Pro" en la caja y el celular.
+- Cargador Lightning: no se cambió la foto pedida, porque muestra decenas de cajas con el logo de Apple.
+- `mensajes-whatsapp.md`: textos listos para pegar con links y la clave a completar.
