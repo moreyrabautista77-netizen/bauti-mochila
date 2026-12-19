@@ -201,7 +201,7 @@ Portada publicada en vivo.
 - Portada: se sacaron "Beneficios" y "Todos los productos".
 - Videos: el tema no muestra videos en la ficha y no hay videos propios. No se usan videos de internet ni generados.
 
-## 11. Logo, 3 categorías y fotos apoyadas (19/12/2026, tema guardado sin publicar)
+## 11. Logo, 3 categorías y fotos apoyadas (19/12/2026, publicado)
 
 - Logo: versión del logo StockStore con las partes blancas en negro para el header blanco (`logo-stockstore-oscuro.png`).
 - Categorías: Tecnología (fundas, 2 cargadores, auriculares, vaso), Zapatillas (7) y Ropa (6 remeras + 2 medias). El menú tiene solo esas 3.
