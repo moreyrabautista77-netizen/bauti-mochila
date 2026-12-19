@@ -176,3 +176,11 @@ Nombres visibles en el checkout: "AirPods x2" pasa a **"Auriculares x2"** y "Vas
 
 - [Probable] Las fotos de los auriculares muestran una caja con estética Apple. Cambiar el título baja el riesgo, pero no lo elimina mientras la foto principal sea esa caja. Lo ideal es una foto propia de los auriculares fuera de la caja, o de una caja sin logo.
 - La dirección de la página (`/products/airpods-pro-2`) y la etiqueta "AirPods" en el texto alternativo de las fotos también se cambian.
+
+## 8. Ajuste final (19/12/2026)
+
+Al ver la portada, los títulos largos amontonaban las tarjetas. Quedaron así:
+- Remeras: solo `Remera Oversize "[Nombre]"`. El "a pedido" y los talles ya aparecen en la tarjeta.
+- Zapatillas: modelo + talle ARG / US, sin el estado (el estado sigue en la descripción).
+
+Portada publicada en vivo.
