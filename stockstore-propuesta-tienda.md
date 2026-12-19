@@ -213,4 +213,4 @@ Portada publicada en vivo.
 
 - Tecnología: combos de cargador (2), auriculares y vaso térmico. Fundas: su propia categoría. Medias: su propia categoría (Nike y Adidas). Ropa: solo las 6 remeras.
 - Menú: Tecnología, Fundas, Zapatillas, Ropa, Medias (ya en vivo).
-- Portada: Tecnología → Fundas → Zapatillas → por marca → Ropa → Medias → Comprá por mayor (guardada, falta publicar).
+- Portada: Tecnología → Fundas → Zapatillas → por marca → Ropa → Medias → Comprá por mayor (publicada).
