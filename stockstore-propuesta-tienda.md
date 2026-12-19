@@ -184,3 +184,11 @@ Al ver la portada, los títulos largos amontonaban las tarjetas. Quedaron así:
 - Zapatillas: modelo + talle ARG / US, sin el estado (el estado sigue en la descripción).
 
 Portada publicada en vivo.
+
+## 9. Rediseño estilo sneaker shop (19/12/2026, publicado)
+
+- Fondo blanco. El negro (#0B0B0C) queda para el header, el hero, la banda mayorista y el pie, y el naranja (#FF6A13) para el acento.
+- Hero "Tendencia" con 4 productos de la colección Tendencia (fundas, 2 cargadores, auriculares).
+- "Comprá por marca" con tarjetas de foto: colecciones Nike, Jordan y Adidas (ordenadas por precio, de mayor a menor).
+- Menú "Menú StockStore" en el header.
+- Pendiente: definir la marca de "Melo 3 Team Red"; fotos con fondo liso; foto de los auriculares sin la caja estilo Apple.
