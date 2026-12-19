@@ -247,3 +247,9 @@ Portada publicada en vivo.
 - Logo original (logo-stockstore.webp) en el header.
 - Botones principales blancos con letra negra; naranja solo en descuentos y escalas.
 - Las fotos siguen sobre cuadrados gris claro (#F3F4F6), porque tienen ese fondo incorporado.
+
+## 17. Letras y fotos más grandes, sin "Zapatillas por marca" (19/12/2026, publicado)
+
+- Grilla de 4 productos por fila en computadora (antes 5), página de 1360 px y menos margen dentro del cuadrado de la foto.
+- Letras más grandes: nombres 16 px, precios 18 px, títulos de sección 22 px, menú 14 px.
+- Portada: Tecnología, Fundas, Zapatillas, Ropa, Medias, Comprá por mayor. Las colecciones Nike, Jordan y Puma siguen existiendo, pero no se muestran.
