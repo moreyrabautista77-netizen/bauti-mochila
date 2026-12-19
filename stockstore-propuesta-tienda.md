@@ -320,3 +320,9 @@ Portada publicada en vivo.
 
 - En la página de producto, las fotos llenan el cuadrado (`cover`) en todo menos Ropa. Recorta arriba y abajo en fotos verticales.
 - Zapatillas: se quitó la animación de flotación y el zoom; quedan quietas y centradas (publicado).
+
+## 29. Zapatillas sin fondo blanco (19/12/2026)
+
+- La primera foto de las 6 zapatillas ahora es la misma foto recortada (PNG sin fondo, centrada). Se borró la versión anterior con fondo blanco/gris; la cantidad de "fotos de referencia" de cada descripción no cambia.
+- Tarjetas de zapatillas: fondo oscuro, foto entera y centrada, sin margen blanco.
+- Página de producto (menos Ropa): foto entera (`contain`), centrada, sobre fondo oscuro; ya no se recorta.
