@@ -214,3 +214,11 @@ Portada publicada en vivo.
 - Tecnología: combos de cargador (2), auriculares y vaso térmico. Fundas: su propia categoría. Medias: su propia categoría (Nike y Adidas). Ropa: solo las 6 remeras.
 - Menú: Tecnología, Fundas, Zapatillas, Ropa, Medias (ya en vivo).
 - Portada: Tecnología → Fundas → Zapatillas → por marca → Ropa → Medias → Comprá por mayor (publicada).
+
+## 13. Fundas en 3 publicaciones, Puma MB.01 y fotos de referencia (19/12/2026, en vivo)
+
+- Fundas: Silicona (el producto original, nueva URL /products/funda-silicona-iphone con redirección), Transparente con imán compatible MagSafe y Transparente antigolpe. Las 3 a $5.000 (antes $7.000), sin control de stock porque no hay conteo por tipo. Fotos del dueño con su fondo original.
+- Descuentos Fundas x5/x10/x15 ahora aplican a la colección Fundas: se pueden mezclar tipos.
+- "Nike Melo 1" era Puma MB.01: renombrada a Puma MB.01 "Tan & Orange", pasada de la colección Nike a Puma, nueva URL con redirección.
+- Fotos de catálogo agregadas como referencia del modelo, después de las fotos del par real y aclarado en la descripción: Puma MB.01 (4), Mamba Rage Bright Mango (1), Mamba Rage Dark Grey (2), Puma Melo 3 (3), Jordan Tatum 2 (3).
+- Medias Adidas: se sacó la foto recortada (tenía restos del fondo); vuelve la original primero.
