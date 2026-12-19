@@ -307,3 +307,9 @@ Portada publicada en vivo.
 
 - Tarjetas de zapatillas: foto entera (contain, 9% de margen, fondo blanco) con flotación suave; zoom al pasar el mouse. Se respeta "reducir movimiento".
 - Reseñas: 5 tarjetas (Facu, Seba texto, Kobe, Lebron, medias). No se usaron capturas con comprobantes ni productos de Apple, JBL o Victoria's Secret.
+
+## 27. Capturas de clientes (19/12/2026, publicado)
+
+- Sección "Capturas de clientes" (`sections/capturas.liquid`) debajo de las reseñas: 5 capturas verticales deslizables (WhatsApp: Facu, Seba, Aaron; Instagram: remeras, medias).
+- Borroneados: comprobantes (nombres completos, CUIT, CVU/CBU), @ de Instagram y foto de perfil. Recortada la tira de miniaturas de las historias.
+- No se publicaron las de AirPods, JBL, Victoria's Secret ni la funda con la manzana.
