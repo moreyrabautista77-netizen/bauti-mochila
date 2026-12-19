@@ -315,3 +315,7 @@ Portada publicada en vivo.
 - No se publicaron las de AirPods, JBL, Victoria's Secret ni la funda con la manzana.
 - Título y bajada de "Capturas de clientes" quitados a pedido (publicado).
 - Sección "Lo que dicen los clientes" quitada de la portada a pedido (publicado). Quedan solo las capturas, sin título. Las fotos siguen en Archivos.
+
+## 28. Galería de producto sin bordes (19/12/2026, publicado)
+
+- En la página de producto, las fotos llenan el cuadrado (`cover`) en todo menos Ropa. Recorta arriba y abajo en fotos verticales.
