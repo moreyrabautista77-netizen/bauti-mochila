@@ -346,3 +346,9 @@ Portada publicada en vivo.
 - Políticas de reembolso y envío redactadas en `politicas-tienda.md` (la herramienta no tiene permiso para cargarlas; se pegan a mano).
 - Pendiente de decisión: la tienda promete "1 semana de garantía", menos que la garantía legal (6 meses nuevos, 3 meses usados).
 - Menciones de "1 semana de garantía" quitadas del pie y de la página de producto (publicado). La garantía legal sigue aplicando.
+
+## 33. Lo quiero, Vendidos, Avisame y mallas (19/12/2026)
+
+- Tema (guardado, sin publicar): botón verde "Lo quiero" por WhatsApp en zapatillas disponibles; productos con etiqueta `vendido` se ocultan de grillas y relacionados y se muestran en la sección "Ya vendidos" (colección `vendidos`) con badge "Vendido"; formulario "Avisame cuando entre" (formulario de contacto de Shopify) en zapatillas y en la colección Zapatillas.
+- Dame 9: stock 1 → 0 (seguía en 1), reactivada con etiqueta `vendido`, descripción "Este par ya se vendió".
+- Mallas Old School: producto creado en BORRADOR ($23.000; descuento "Mallas x12" $12.000 menos c/u desde 12 unidades = $11.000 c/u). Sin foto: la foto enviada muestra logos de Billabong, Quiksilver y Hurley; falta confirmar si son originales.
