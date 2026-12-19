@@ -258,3 +258,8 @@ Portada publicada en vivo.
 
 - Las 6 remeras (30 talles) bajaron de $32.000 a $28.000. Precio tachado sigue en $35.000 (etiqueta -20%).
 - Descripción y SEO: "$25.000 en efectivo · $28.000 por transferencia, tarjeta o Mercado Pago".
+
+## 19. Fotos borradas y botón de compra arreglado (19/12/2026, publicado)
+
+- Fotos borradas a pedido: recortada del par real en Bright Mango y Dark Grey; en la MB.01, la recortada del talón y las de referencia de talón y suela (descripción: "Las primeras 2 fotos").
+- Error del tema: en productos de una sola versión (zapatillas, medias, etc.) el botón quedaba en "Elegí una opción" y no dejaba comprar. Arreglado en assets/stockstore.js: si el producto no tiene opciones, se elige la primera versión disponible.
