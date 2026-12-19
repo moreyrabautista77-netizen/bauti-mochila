@@ -253,3 +253,8 @@ Portada publicada en vivo.
 - Grilla de 4 productos por fila en computadora (antes 5), página de 1360 px y menos margen dentro del cuadrado de la foto.
 - Letras más grandes: nombres 16 px, precios 18 px, títulos de sección 22 px, menú 14 px.
 - Portada: Tecnología, Fundas, Zapatillas, Ropa, Medias, Comprá por mayor. Las colecciones Nike, Jordan y Puma siguen existiendo, pero no se muestran.
+
+## 18. Remeras a $28.000 (19/12/2026, en vivo)
+
+- Las 6 remeras (30 talles) bajaron de $32.000 a $28.000. Precio tachado sigue en $35.000 (etiqueta -20%).
+- Descripción y SEO: "$25.000 en efectivo · $28.000 por transferencia, tarjeta o Mercado Pago".
