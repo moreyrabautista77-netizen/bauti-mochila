@@ -240,3 +240,10 @@ Portada publicada en vivo.
   - 120 pares $36.000 la docena ("Medias x120 (10 docenas)": $4.000 menos por par)
 - Etiquetas escala actualizadas (la sección "Comprá por mayor" las lee), descripciones y SEO actualizados.
 - Stock actual: 17 pares (12 Nike + 5 Adidas), sin venta sin stock: los packs de 60 y 120 no se pueden comprar desde la web hasta reponer.
+
+## 16. Versión negra (19/12/2026, publicado)
+
+- Toda la página en negro (#0B0B0C) con textos blancos; "Comprá por mayor" en #141416.
+- Logo original (logo-stockstore.webp) en el header.
+- Botones principales blancos con letra negra; naranja solo en descuentos y escalas.
+- Las fotos siguen sobre cuadrados gris claro (#F3F4F6), porque tienen ese fondo incorporado.
