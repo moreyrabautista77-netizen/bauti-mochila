@@ -334,3 +334,8 @@ Portada publicada en vivo.
 - Tatum 2: borradas la foto de catálogo del talón y la primera foto real (sillón), a pedido.
 - Página de producto: las zapatillas recortadas (archivos zapa-*.png) se ven sobre cuadrado blanco.
 - Tarjetas de zapatillas con foto recortada (zapa-*.png): fondo blanco (publicado).
+
+## 31. Envío a coordinar (19/12/2026, en vivo)
+
+- La tarifa "Estándar" de $5.555 (mercado Argentina, envíos gestionados por mercado) pasó a "Envío a coordinar por WhatsApp", $0, con la aclaración de que el costo se calcula por provincia y se paga aparte.
+- Pendiente: precios por provincia (el dueño tiene que pasar la lista).
