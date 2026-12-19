@@ -229,3 +229,14 @@ Portada publicada en vivo.
 - Tema: las fotos de producto y de las tarjetas de marca se muestran enteras dentro del cuadrado (sin recorte, con margen) y el fondo blanco se funde con el gris de la tarjeta.
 - Menú: el link de la categoría activa ya no queda invisible.
 - Pendiente: foto de catálogo para la Adidas Dame 9; revisar que la foto de referencia de la Bright Mango sea la misma combinación de colores.
+
+## 15. Dame 9 vendida y medias mayoristas (19/12/2026, en vivo)
+
+- Adidas Dame 9: archivada (vendida). Se puede restaurar desde Productos → Archivados. Se sacó la tarjeta Adidas de "Zapatillas por marca" (publicado).
+- Medias Nike y Adidas, escala nueva (se combinan las dos marcas):
+  - 1 par $7.000 · pack x3 $19.000 (sin cambios)
+  - 12 pares $42.000 ("Medias x12": $3.500 menos por par; antes $35.000)
+  - 60 pares $39.000 la docena ("Medias x60 (5 docenas)": $3.750 menos por par)
+  - 120 pares $36.000 la docena ("Medias x120 (10 docenas)": $4.000 menos por par)
+- Etiquetas escala actualizadas (la sección "Comprá por mayor" las lee), descripciones y SEO actualizados.
+- Stock actual: 17 pares (12 Nike + 5 Adidas), sin venta sin stock: los packs de 60 y 120 no se pueden comprar desde la web hasta reponer.
