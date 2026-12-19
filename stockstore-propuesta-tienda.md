@@ -347,7 +347,7 @@ Portada publicada en vivo.
 - Pendiente de decisión: la tienda promete "1 semana de garantía", menos que la garantía legal (6 meses nuevos, 3 meses usados).
 - Menciones de "1 semana de garantía" quitadas del pie y de la página de producto (publicado). La garantía legal sigue aplicando.
 
-## 33. Lo quiero, Vendidos, Avisame y mallas (19/12/2026)
+## 33. Lo quiero, Vendidos, Avisame y mallas (19/12/2026, tema publicado)
 
 - Tema (guardado, sin publicar): botón verde "Lo quiero" por WhatsApp en zapatillas disponibles; productos con etiqueta `vendido` se ocultan de grillas y relacionados y se muestran en la sección "Ya vendidos" (colección `vendidos`) con badge "Vendido"; formulario "Avisame cuando entre" (formulario de contacto de Shopify) en zapatillas y en la colección Zapatillas.
 - Dame 9: stock 1 → 0 (seguía en 1), reactivada con etiqueta `vendido`, descripción "Este par ya se vendió".
