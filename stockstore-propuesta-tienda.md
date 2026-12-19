@@ -263,3 +263,9 @@ Portada publicada en vivo.
 
 - Fotos borradas a pedido: recortada del par real en Bright Mango y Dark Grey; en la MB.01, la recortada del talón y las de referencia de talón y suela (descripción: "Las primeras 2 fotos").
 - Error del tema: en productos de una sola versión (zapatillas, medias, etc.) el botón quedaba en "Elegí una opción" y no dejaba comprar. Arreglado en assets/stockstore.js: si el producto no tiene opciones, se elige la primera versión disponible.
+
+## 20. Vaso fuera de la tienda y fotos de catálogo mejoradas con IA (19/12/2026, en vivo)
+
+- Vaso térmico cafetero: archivado (recuperable desde Productos → Archivados). Descuento "Vaso x2" desactivado. Texto de Tecnología en la portada sin "vaso térmico" (publicado). La colección "Vasos Cafeteros" quedó sin productos visibles y fuera del menú; la herramienta no permite despublicarla, se puede hacer desde el admin.
+- 14 fotos de catálogo agrandadas con Real-ESRGAN x4 (de 256–500 px a 1024–2000 px) y reemplazadas en el mismo lugar: Tatum 2 (3), Melo 3 (3), MB.01 (2), Bright Mango (1), Dark Grey (1), remeras Lebron Smoke (2) y Kobe 24 (2).
+- No se pasaron por IA las fotos reales de los pares usados (la IA inventa detalle). Tampoco la foto de la Dark Grey sobre madera, por si es del par real.
