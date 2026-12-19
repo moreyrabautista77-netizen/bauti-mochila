@@ -200,3 +200,11 @@ Portada publicada en vivo.
 - Tema: header blanco con "STOCKSTORE" en texto, menú en mayúsculas chicas, tarjetas sin borde ni botón (foto, nombre, precio), botones negros, banda mayorista y pie en claro. Naranja solo en descuentos y precios por cantidad.
 - Portada: se sacaron "Beneficios" y "Todos los productos".
 - Videos: el tema no muestra videos en la ficha y no hay videos propios. No se usan videos de internet ni generados.
+
+## 11. Logo, 3 categorías y fotos apoyadas (19/12/2026, tema guardado sin publicar)
+
+- Logo: versión del logo StockStore con las partes blancas en negro para el header blanco (`logo-stockstore-oscuro.png`).
+- Categorías: Tecnología (fundas, 2 cargadores, auriculares, vaso), Zapatillas (7) y Ropa (6 remeras + 2 medias). El menú tiene solo esas 3.
+- Portada: Tecnología → Zapatillas → Zapatillas por marca → Ropa → Comprá por mayor. Se sacó el bloque "Tendencia".
+- Fotos: las 13 con fondo liso se rehicieron con sombra pegada al contorno (ya no flotan) y se borraron las versiones anteriores.
+- Siguen inclinadas por la foto original: Jordan Tatum 2 y Nike Bright Mango.
