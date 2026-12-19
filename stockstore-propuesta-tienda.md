@@ -345,3 +345,4 @@ Portada publicada en vivo.
 - Tema (guardado, sin publicar): el cartel "Pedí antes del 23/12" se oculta solo desde el 24/12; la sección y la etiqueta navideña se ocultan solas desde el 26/12.
 - Políticas de reembolso y envío redactadas en `politicas-tienda.md` (la herramienta no tiene permiso para cargarlas; se pegan a mano).
 - Pendiente de decisión: la tienda promete "1 semana de garantía", menos que la garantía legal (6 meses nuevos, 3 meses usados).
+- Menciones de "1 semana de garantía" quitadas del pie y de la página de producto (publicado). La garantía legal sigue aplicando.
