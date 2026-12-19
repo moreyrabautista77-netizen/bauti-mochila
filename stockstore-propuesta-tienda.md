@@ -313,3 +313,4 @@ Portada publicada en vivo.
 - Sección "Capturas de clientes" (`sections/capturas.liquid`) debajo de las reseñas: 5 capturas verticales deslizables (WhatsApp: Facu, Seba, Aaron; Instagram: remeras, medias).
 - Borroneados: comprobantes (nombres completos, CUIT, CVU/CBU), @ de Instagram y foto de perfil. Recortada la tira de miniaturas de las historias.
 - No se publicaron las de AirPods, JBL, Victoria's Secret ni la funda con la manzana.
+- Título y bajada de "Capturas de clientes" quitados a pedido (publicado).
